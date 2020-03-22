@@ -42,4 +42,4 @@ Para poder establecer la comunicación entre los usuarios se creara un Chat dire
 * Miguel Angel Gomez Chacon <miagomezch@unal.edu.co> 
 * Miller Alexander Correa Gonzalez <macorreag@unal.edu.co>
 #### 1.2.3. Lista de Arquitectos Líderes:
-Prototipo #1 : Miller Alexander Correa Gonzalez
+* Prototipo #1 - Miller Alexander Correa Gonzalez
