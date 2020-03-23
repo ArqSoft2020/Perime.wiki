@@ -291,4 +291,4 @@ Finalmente, se presentan las relaciones de la vista C&C
 - Attachment (external_connector: perime_map_sdk, perime_gui_movil): relación que permite usar mapas en la interfaz móvil.
 - Attachment (external_connector: perime_map_sdk, perime_gui_web): relación que permite usar mapas en la interfaz web.
 - Attachment (external_connector: perime_map_sdk, perime_busqueda): relación que permite integrar las búsquedas en los mapas.
-- Attachment (external_connector: perime_losprecios_sdk, perime_busqueda): relación que permite usar los datos de *losprecios.co* acerca de los productos.
+- Attachment (external_connector: perime_losprecios_sdk, perime_busqueda): relación que permite usar la informacion de la pagina web *losprecios.co* acerca de los productos.
