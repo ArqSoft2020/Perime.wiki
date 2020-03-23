@@ -8,6 +8,8 @@
 
 #### 2.1.2. Representación en Cajas
 
+![Vista Caja](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e766149d9dde77c4c40f3b0/e7952c5bd41018b64f438d2c16d4bda7/Vistas-Vista_Cajas.jpg)
+
 #### 2.1.3. Representación en Sarch
 
 architecture {  
