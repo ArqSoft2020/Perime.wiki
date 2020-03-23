@@ -18,14 +18,12 @@ Para poder establecer la comunicación entre los usuarios se creara un Chat dire
 
 - [ ] Usuarios publican las fechas de vencimiento de sus productos
 - [ ] El usuario puede ver la ubicación de los productos en un mapa
-- [ ] El usuario puede ver la ubicación de los productos en un mapa
 - [ ] El usuario puede entablar conversación con los vendedores mediante un chat
 - [ ] Mostrar en un mapa según la categoria seleccionada productos proximos a vencer en cercanias
 - [ ] El usuario puede filtrar por categorías los productos que están disponibles
 - [ ] Jalar información de los productos ya existentes en la Base de Datos registrados.
 - [ ] Ofrecer alternativas como supermercados y tiendas ofreciendo el mismo producto nuevo
 - [ ] Los usuarios se registrarán para hacer uso de la aplicación.
-- [ ] Permitir el acceso a la ubicación de los productos próximos a vencer
 
 
 #### 1.1.4. Prototipo: #1
