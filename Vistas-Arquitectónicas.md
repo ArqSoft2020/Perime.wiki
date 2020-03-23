@@ -4,7 +4,7 @@
 
 #### 2.1.1. Representación en Grafo
 
-![Vistas-Vista Grafo ](https://user-images.githubusercontent.com/32028541/77270561-481ea800-6c7a-11ea-886d-de649596ee97.png)
+![Vistas-Vista Grafo ](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614998d5a0274153f158/125169ffe738e386b148ab300a642b8e/Vistas-Vista_Grafo_.png)
 
 #### 2.1.2. Representación en Cajas
 
