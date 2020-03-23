@@ -4,6 +4,8 @@
 
 #### 2.1.1. Representación en Grafo
 
+![Vistas-Vista Grafo ](https://user-images.githubusercontent.com/32028541/77270561-481ea800-6c7a-11ea-886d-de649596ee97.png)
+
 #### 2.1.2. Representación en Cajas
 
 #### 2.1.3. Representación en Sarch
