@@ -6,7 +6,7 @@
 
 El objetivo del sistema es permitir a los usuarios intercambiar y vender productos de diversa índole que estén próximos a vencer.
 
-El proyecto *Perime* consiste en un Mapa que tendrá diferentes tipos de filtros para visualizar los diferentes tipos de productos disponibles en una área del mapa seleccionada, así como de los que se encuentran en su cercanía. El usuario podrá tener contacto por medio de un chat con el oferente para acordar tanto precios como el sitio de encuentro para la entrega del producto.
+El proyecto *Périmé* consiste en un Mapa que tendrá diferentes tipos de filtros para visualizar los diferentes tipos de productos disponibles en una área del mapa seleccionada, así como de los que se encuentran en su cercanía. El usuario podrá tener contacto por medio de un chat con el oferente para acordar tanto precios como el sitio de encuentro para la entrega del producto.
 
 #### 1.1.1. Nombre 
 Périmé
