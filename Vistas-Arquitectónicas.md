@@ -135,56 +135,86 @@ architecture {
 
 
 #### 2.1.4. Descripción de la Vista:
+**Sistema de Software:** Perime
 
-Existen cuatro tipos de de componentes. A continuación, la descripción de cada uno de ellos.
+**Módulos**
 
-- Frontend: Interfaces por las que el usuario podrá realizar uso de la aplicación.
-- Backend: Lógica sobre la cual trabaja el sistema.
-- Database: Base de datos (relacional o no) donde se almacenarán los datos de la aplicación.
-- External: Se refiere a componentes de terceros que se utilizarán en el sistema. 
+- **CHATS:** Sistema de Chats
+- **MAPA:** Interfaz de Mapa
+- **BUSCADOR:** Sistema de Filtros
+- ** CUENTA:** Sistema de Autenticación
+- **PUBLICACIONES:** Compartir Información de Productos
 
+**Submódulos**
 
+- **CREAR CHAT:** Acción de Inicializar un Chat
+- **LEER CHAT:**  Acción de obtener un chat
+- **ACTUALIZAR CHAT:** Acción de refrescar el estado de un chat
+- **ELIMINAR CHAT:** Acción de Borrar los Datos de un Chat del Sistema
 
-Se presentan cada uno de los componentes y sus conectores junto con una pequeña descripción.
+- **MOSTRAR MAPA:** Acción de Renderizar Mapa y Datos
+- **ACTUALIZAR MAPA:** Acción de Reubicar Datos
 
+- **CREAR FILTRO:** Acción de obtener ciertas publicaciones específicas
 
+- **CREAR CUENTA:** Acción de iniciar una cuenta de usuario
+- **LEER CUENTA:** Acción de obtener los datos de una cuenta de usuario
+- **ACTUALIZAR CUENTA:** Acción de modificar datos de cuenta
 
-- Component frontend perime_gui_movil: funciona para el uso del sistema desde un dispositivo móvil.
-- Component frontend perime_gui_web: funciona para el uso del sistema desde un navegador.
-- Component backend perime_cuenta: realiza las actividades requeridas en cuanto a la cuenta del usuario.
-- Component backend perime_chat: realiza las actividades requeridas para la comunicación entre el oferente y el interesado (medio de comunicación).
-- Component backend perime_publicacion: realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
-- Component backend perime_busqueda: realiza las búsquedas necesarias en la base de datos y en el componente de precios.
-- Component database perime_cuenta_chat_db: base de datos encargada de almacenar los datos de las cuentas de los usuario, así como de los chats entre los usuarios.
-- Component database perime_publicacion_db: base de datos encargada de almacenar los datos de las publicaciones y servir a búsquedas de los productos.
-- Component external perime_map_sdk: componente del cual se consumirá con el fin de proporcionar una vista con mapa en las interfaces.
-- Component external perime_losprecios_sdk: componente del cual se obtendrá información de los productos.
-- Connector rest_connector: conexión rest hacia los componentes de frontend desde los componentes del backend.
-- Connector database_connector: conexión a las bases de datos desde los componentes en el backend.
-- Connector external_connector: conexión a los componentes externos para su uso.
+- **CREAR PUBLICACIÓN:** Acción de construir datos sobre un producto
+- **LEER PUBLICACIÓN:** Acción de obtener datos de un producto
+- **ACTUALIZAR PUBLICACIÓN:** Acción de Modificar datos de un producto
+- **ELIMINAR PUBLICACIÓN:** Acción de Borrar Publicación del Sistema
 
+**Funcionalidades**
 
+- **Enviar Texto:** Enviar Caracteres de texto por un canal entre dos usuarios
+- **Eliminar Texto:** Borrar una Cadena de caracteres enviada por un canal de comunicación
+- **Subir Foto:** Enviar Archivo de tipo Imagen por un canal entre dos usuarios.
 
-Finalmente, se presentan las relaciones de la vista C&C
+- **Listar Conversación:** Mostrar todas los canales creados por un Usuario
+- **Obtener Contenido Conversación:** Cargar Textos e Imágenes de un canal
 
+- **Notificar Mensaje:** Alertar de un nuevo mensaje en el canal
 
+- **Borrado Manual Conversación:** Eliminado de un canal mediante un botón
+- **Borrado Automático Conversación:** Eliminado de un canal después de validado una compra
 
-- Attachment (rest_connector: perime_gui_movil, perime_cuenta): relación que permite el intercambio de información entre la interfaz móvil y el componente de cuenta. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_movil, perime_chat): relación que permite el intercambio de información entre la interfaz móvil y el componente de chat. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_movil, perime_publicacion): relación que permite el intercambio de información entre la interfaz móvil y el componente de publicación. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_movil, perime_busqueda): relación que permite el intercambio de información entre la interfaz móvil y el componente de búsqueda. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_web, perime_cuenta): relación que permite el intercambio de información entre la interfaz web y el componente de cuenta. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_web, perime_chat): relación que permite el intercambio de información entre la interfaz web y el componente de chat. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_web, perime_publicacion): relación que permite el intercambio de información entre la interfaz web y el componente de publicación. Esto por medio de rest.
-- Attachment (rest_connector: perime_gui_web, perime_busqueda): relación que permite el intercambio de información entre la interfaz webl y el componente de búsqueda. Esto por medio de rest.
-- Attachment (database_connector: perime_cuenta, perime_cuenta_chat_db): relación que permite las operaciones CRUD referentes a la cuenta en la base de datos “cuenta_chat_db”.
-- Attachment (database_connector: perime_chat, perime_cuenta_chat_db): relación que permite las operaciones CRUD referentes al chat en la base de datos “cuenta_chat_db”.
-- Attachment (database_connector: perime_publicacion,perime_publicacion_db): relación que permite las operaciones CRUD referentes a la publicación en la base de datos “publicacion_db”.
-- Attachment (database_connector: perime_busqueda, perime_publicacion_db): relación que permite las operaciones CRUD referentes a la búsqueda en la base de datos “publicacion_db”.
-- Attachment (external_connector: perime_map_sdk, perime_gui_movil): relación que permite usar mapas en la interfaz móvil.
-- Attachment (external_connector: perime_map_sdk, perime_gui_web): relación que permite usar mapas en la interfaz web.
-- Attachment (external_connector: perime_map_sdk, perime_busqueda): relación que permite integrar las búsquedas en los mapas.
-- Attachment (external_connector: perime_losprecios_sdk, perime_busqueda): relación que permite usar los datos de *precios.com* acerca de los productos.
+- **Mostrar Marcadores:** Renderizar Puntos en el Mapa con una figura marcador
+- **Mostrar Mapa de Calor:** Renderizar zonas de alta medida de variables por calor
+- **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o Calor en tiempo Real
+
+- **Filtro Ubicación:** Formulario de Filtro mediante opción de Ubicación
+- **Filtro Tiendas:** Formulario de Filtro mediante opción de Tiendas
+- **Filtro Tipo de Productos:** Formulario de Filtro mediante opción de Tipo de Productos.
+
+- **Registrarse:** Crear una cuenta dentro de la aplicación
+
+- **Listar Configuraciones:** Mostrar ítems de configuración establecidos
+- **Listar Información:** Mostrar los datos básicos de una cuenta de usuario en perfil y configuración
+- **Autenticarse:** Obtener toda la información de un usuario
+
+- **Modificar Información:** Actualizar un dato específico de un usuario mediante un formulario
+- **Subir Foto Cuenta:** Actualizar la Foto de Perfil de un usuario mediante un formulario
+
+- **Añadir Descripción:** Campo de descripción para la creación de un producto
+- **Añadir Imagen Publicación:** campo de Imagen para la creación de un producto
+- **Añadir Caducidad:** Campo de fecha para la creación de un producto
+- **Añadir Ubicación:** Campo de coordenadas para la creación de un producto
+- **Añadir Categorías:** Campo de categorías para la creación de un producto
+- **Seleccionar Producto Ya existente:** Campo de reutilización de un perfil de producto
+
+- **Listar Publicación:** Mostrar todas las publicaciones de una zona
+- **Obtener Contenido Publicación:** Obtener todos los datos de una publicación
+
+- **Editar Descripción:** Actualizar Campo Descripción de una publicación
+- **Cambiar Imagen:** Actualizar la Imagen de una publicación
+- **Cambiar Precio:** Actualizar el campo Precio de una publicación
+- **Editar Fecha Caducidad:** Actualizar campo fecha de caducidad
+
+- ** Borrado Manual de publicación:** Eliminar todos los datos de una publicación mediante un botón
+- **Borrado Automático de publicación:** Eliminar todos los datos de una publicación al concretarse una compra si está habilitado
+
 ### 2.2. Vista de Componentes y Conectores (C&C)
 
 #### 2.2.1. Representación Gráfica
