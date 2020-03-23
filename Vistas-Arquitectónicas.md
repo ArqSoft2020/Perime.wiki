@@ -12,9 +12,10 @@
 
 #### 2.1.3. Representación en Sarch
 
-architecture {  
-	  
-	software_system: ProduitPerime;  
+```
+architecture {  	
+  
+	software_system: Perime;  
 	author: Macorreag_Kavanegasm_Luaavilagu_Miagomez_Cfpinedao_Daandradec;
 	  
 	architectural_views {  
@@ -129,6 +130,9 @@ architecture {
 		::		  
 	}  
 }  
+```
+
+
 
 #### 2.1.4. Descripción de la Vista:
 
@@ -184,9 +188,12 @@ Finalmente, se presentan las relaciones de la vista C&C
 ### 2.2. Vista de Componentes y Conectores (C&C)
 
 #### 2.2.1. Representación Gráfica
+
 ![Vista de Componentes y Conectores (C&C)](https://trello-attachments.s3.amazonaws.com/5e76614ad41ae3431ef388c9/1051x734/35fe603fcf4c68080da3face9b7953db/Vistas-View_C%26C.png)
+
 #### 2.2.2. Representación en Sarch
 
+```
 	:: 
  
 	component_and_connector_view :: 
@@ -232,18 +239,9 @@ Finalmente, se presentan las relaciones de la vista C&C
 			attachment (external_connector: perime_losprecios_sdk, perime_busqueda); 
 		} 
 	:: 
+```
 
 #### 2.2.3. Descripción de la Vista (descripción de los elementos y las relaciones de la vista arquitectónica)
-
-
-
-       component_types {
-             frontend;
-             backend;
-             database;
-             external; 
-                }
-
 
 Existen cuatro tipos de de componentes. A continuación, la descripción de cada uno de ellos.
 
