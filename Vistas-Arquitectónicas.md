@@ -13,13 +13,7 @@
 #### 2.1.3. Representación en Sarch
 
 ```
-architecture {  	
   
-	software_system: Perime;  
-	author: Macorreag_Kavanegasm_Luaavilagu_Miagomez_Cfpinedao_Daandradec;
-	  
-	architectural_views {  
-		  
 		decomposition_view ::  
 			  
 			elements {  
@@ -127,9 +121,7 @@ architecture {
 				f: borradoManualPublicacion is_part_of sm: eliminarPublicacion; 
 				f: borradoAutomaticoPublicacion is_part_of sm: eliminarPublicacion; 
 			}  
-		::		  
-	}  
-}  
+	
 ```
 
 
