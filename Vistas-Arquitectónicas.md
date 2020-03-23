@@ -15,7 +15,7 @@
 ### 2.2. Vista de Componentes y Conectores (C&C)
 
 #### 2.2.1. Representación Gráfica
-![[Vista de Componentes y Conectores (C&C)] 2.2.1. Representación Gráfica]![](https://trello-attachments.s3.amazonaws.com/5e76614ad41ae3431ef388c9/1051x734/35fe603fcf4c68080da3face9b7953db/Vistas-View_C%26C.png)
+![](https://trello-attachments.s3.amazonaws.com/5e76614ad41ae3431ef388c9/1051x734/35fe603fcf4c68080da3face9b7953db/Vistas-View_C%26C.png)
 #### 2.2.2. Representación en Sarch
 
 	:: 
