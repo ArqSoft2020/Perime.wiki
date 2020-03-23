@@ -216,8 +216,7 @@
 #### 2.2.2. Representación en Sarch
 
 ```
-	:: 
- 
+	
 	component_and_connector_view :: 
  
 		elements { 
@@ -260,7 +259,7 @@
 			attachment (external_connector: perime_map_sdk, perime_busqueda); 
 			attachment (external_connector: perime_losprecios_sdk, perime_busqueda); 
 		} 
-	:: 
+
 ```
 
 #### 2.2.3. Descripción de la Vista (descripción de los elementos y las relaciones de la vista arquitectónica)
