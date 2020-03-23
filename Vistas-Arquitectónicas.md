@@ -134,7 +134,7 @@
 - **CHATS:** Sistema de Chats
 - **MAPA:** Interfaz de Mapa
 - **BUSCADOR:** Sistema de Filtros
-- ** CUENTA:** Sistema de Autenticación
+- **CUENTA:** Sistema de Autenticación
 - **PUBLICACIONES:** Compartir Información de Productos
 
 **Submódulos**
