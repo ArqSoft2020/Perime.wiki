@@ -212,7 +212,7 @@ architecture {
 - **Cambiar Precio:** Actualizar el campo Precio de una publicación
 - **Editar Fecha Caducidad:** Actualizar campo fecha de caducidad
 
-- ** Borrado Manual de publicación:** Eliminar todos los datos de una publicación mediante un botón
+- **Borrado Manual de publicación:** Eliminar todos los datos de una publicación mediante un botón
 - **Borrado Automático de publicación:** Eliminar todos los datos de una publicación al concretarse una compra si está habilitado
 
 ### 2.2. Vista de Componentes y Conectores (C&C)
