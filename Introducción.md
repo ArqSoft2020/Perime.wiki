@@ -4,10 +4,12 @@
 
 ###  1.1. Sistema de Software
 
-El proyecto *Perime* consiste en un Mapa que tendrá diferentes tipos de filtros para visualizar los diferentes tipos de productos disponibles en una área del mapa seleccionada.
+El objetivo del sistema es permitir a los usuarios intercambiar y vender productos de diversa índole que estén próximos a vencer.
+
+El proyecto *Perime* consiste en un Mapa que tendrá diferentes tipos de filtros para visualizar los diferentes tipos de productos disponibles en una área del mapa seleccionada, así como de los que se encuentran en su cercanía. El usuario podrá tener contacto por medio de un chat con el oferente para acordar tanto precios como el sitio de encuentro para la entrega del producto.
 
 #### 1.1.1. Nombre 
-Perime
+Périmé
 #### 1.1.2. Logo
 
 #### 1.1.3. Descripción
@@ -16,13 +18,12 @@ Los precios serán establecidos por los usuarios que realizan cada una de las pu
 Para poder establecer la comunicación entre los usuarios se creara un Chat directo entre los compradores y vendedores para facilitar y establecer los mecanismos de la venta, este chat desaparecerá una vez se concrete la venta.
 
 
-- [ ] Usuarios publican las fechas de vencimiento de sus productos
-- [ ] El usuario puede ver la ubicación de los productos en un mapa
-- [ ] El usuario puede entablar conversación con los vendedores mediante un chat
-- [ ] Mostrar en un mapa según la categoria seleccionada productos proximos a vencer en cercanias
-- [ ] El usuario puede filtrar por categorías los productos que están disponibles
-- [ ] Jalar información de los productos ya existentes en la Base de Datos registrados.
-- [ ] Ofrecer alternativas como supermercados y tiendas ofreciendo el mismo producto nuevo
+- [ ] Usuarios publican las fechas de vencimiento de sus productos.
+- [ ] El usuario puede ver la ubicación de los productos en un mapa.
+- [ ] El usuario puede entablar conversación con los oferentes mediante un chat.
+- [ ] Mostrar en un mapa según la categoria seleccionada productos proximos a vencer en cercanias.
+- [ ] El usuario puede filtrar por categorías los productos que están disponibles.
+- [ ] Obtener información de los productos ya existentes en la Base de Datos registrados.
 - [ ] Los usuarios se registrarán para hacer uso de la aplicación.
 
 
