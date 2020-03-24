@@ -127,7 +127,7 @@
 
 
 #### 2.1.4. Descripción de la Vista:
-**Sistema de Software:** Perime
+**Sistema de Software:** Périmé
 
 **Módulos**
 
