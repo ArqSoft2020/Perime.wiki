@@ -12,6 +12,8 @@ El proyecto *Périmé* consiste en un Mapa que tendrá diferentes tipos de filtr
 Périmé
 #### 1.1.2. Logo
 
+![LogoPerime](https://github.com/ArqSoft2020/Perime/blob/master/Images/Logo.png?raw=true)
+
 #### 1.1.3. Descripción
 
 Los precios serán establecidos por los usuarios que realizan cada una de las publicaciones de los productos que se encuentran próximos a vencer, la idea es permitir la distribución de productos con un coste mucho menor al del mercado debido a su proximidad a caducar y evitar de esta manera el vencimiento de los mismos.
