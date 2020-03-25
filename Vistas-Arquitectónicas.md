@@ -283,7 +283,7 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 - **Component backend perime_chat:** realiza las actividades requeridas para la comunicación entre el oferente y el interesado (medio de comunicación).
 - **Component backend perime_publicacion:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
 - **Component backend perime_busqueda:** realiza las búsquedas necesarias en la base de datos y en el componente de precios.
-- **Component database perime_cuenta_chat_db:** base de datos encargada de almacenar los datos de las cuentas de los usuario, así como de los chats entre los usuarios.
+- **Component database perime_cuenta_chat_db:** base de datos encargada de almacenar los datos de las cuentas de los usuarios, así como de los chats entre los usuarios.
 - **Component database perime_publicacion_db:** base de datos encargada de almacenar los datos de las publicaciones y servir a búsquedas de los productos.
 - **Component external perime_map_sdk:** componente del cual se consumirá con el fin de proporcionar una vista con mapa en las interfaces.
 - **Component external perime_losprecios_sdk:** componente del cual se obtendrá información de los productos.
@@ -312,4 +312,4 @@ Finalmente, se presentan las relaciones de la vista C&C
 - **Attachment (external_connector: perime_map_sdk, perime_gui_movil):** relación que permite usar mapas en la interfaz móvil.
 - **Attachment (external_connector: perime_map_sdk, perime_gui_web):** relación que permite usar mapas en la interfaz web.
 - **Attachment (external_connector: perime_map_sdk, perime_busqueda):** relación que permite integrar las búsquedas en los mapas.
-- **Attachment (external_connector: perime_losprecios_sdk, perime_busqueda):** relación que permite usar la informacion de la pagina web *losprecios.co* acerca de los productos.
+- **Attachment (external_connector: perime_losprecios_sdk, perime_busqueda):** relación que permite usar la informacion de la pagina web *losprecios.co* acerca de los productos y sus caracteristicas.
