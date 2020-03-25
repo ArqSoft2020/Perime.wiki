@@ -14,123 +14,113 @@
 
 ```
 
-architecture {  
-	  
-	software_system: ProduitPerime;  
-	author: macorreag_kavanegasm_luaavilagu_miagomezch_cfpinedao_daandradec
-	  
-            decomposition_view ::  
-                
-            elements {  
-                module chats;  
-                module mapa;  
-                module buscador; 
-                module cuenta; 
-                module publicaciones; 
-                submodule crearChat;  
-                submodule leerChat;  
-                submodule actualizarChat;  
-                submodule eliminarChat;  
-                submodule mostrarMapa;  
-                submodule actualizarMapa;  
-                submodule crearCuenta;  
-                submodule crearFiltro;  
-                submodule leerCuenta; 
-                submodule actualizarCuenta;  
-                submodule crearPublicacion;  
-                submodule leerPublicacion;  
-                submodule actualizarPublicacion; 
-                submodule eliminarPublicacion; 
-                functionality eliminarTexto;  
-                functionality enviarTexto;  
-                functionality subirFoto;  
-                functionality listarConversaciones;  
-                functionality obtenerContenidoConversacion;  
-                functionality notificarMensaje;  
-                functionality borradoManualConversacion;  
-                functionality borradoAutomaticoConversacion;  
-                functionality mostrarMarcadores;  
-                functionality mostrarMapaCalor;  
-                functionality reubicarResultadoBusqueda;  
-                functionality filtroUbicacion;  
-                functionality filtroTienda;  
-                functionality filtroTipoProducto;  
-                functionality registrarse;  
-                functionality listarConfiguraciones;  
-                functionality listarInformacion;  
-                functionality autenticacion;  
-                functionality modificarInformacion;  
-                functionality subirFotoCuenta;  
-                functionality anadirDescripcion;  
-                functionality anadirImagenPublicacion;  
-                functionality anadirCaducidad;  
-                functionality anadirUbicacion;  
-                functionality anadirCategorias;  
-                functionality seleccionarProductoYaExistente;  
-                functionality listarPublicacion;  
-                functionality obtenerContenidoPublicacion;  
-                functionality editarDescripcion;  
-                functionality cambiarImagen; 
-                functionality cambiarPrecio;  
-                functionality editarFechaCaducidad; 
-                functionality borradoManualPublicacion;  
-                functionality borradoAutomaticoPublicacion;  
+decomposition_view ::  
+		
+	elements {  
+		module chats;  
+		module mapa;  
+		module buscador; 
+		module cuenta; 
+		module publicaciones; 
+		submodule crearChat;  
+		submodule leerChat;  
+		submodule actualizarChat;  
+		submodule eliminarChat;  
+		submodule mostrarMapa;  
+		submodule actualizarMapa;  
+		submodule crearCuenta;  
+		submodule crearFiltro;  
+		submodule leerCuenta; 
+		submodule actualizarCuenta;  
+		submodule crearPublicacion;  
+		submodule leerPublicacion;  
+		submodule actualizarPublicacion; 
+		submodule eliminarPublicacion; 
+		functionality eliminarTexto;  
+		functionality enviarTexto;  
+		functionality subirFoto;  
+		functionality listarConversaciones;  
+		functionality obtenerContenidoConversacion;  
+		functionality notificarMensaje;  
+		functionality borradoManualConversacion;  
+		functionality borradoAutomaticoConversacion;  
+		functionality mostrarMarcadores;  
+		functionality mostrarMapaCalor;  
+		functionality reubicarResultadoBusqueda;  
+		functionality filtroUbicacion;  
+		functionality filtroTienda;  
+		functionality filtroTipoProducto;  
+		functionality registrarse;  
+		functionality listarConfiguraciones;  
+		functionality listarInformacion;  
+		functionality autenticacion;  
+		functionality modificarInformacion;  
+		functionality subirFotoCuenta;  
+		functionality anadirDescripcion;  
+		functionality anadirImagenPublicacion;  
+		functionality anadirCaducidad;  
+		functionality anadirUbicacion;  
+		functionality anadirCategorias;  
+		functionality seleccionarProductoYaExistente;  
+		functionality listarPublicacion;  
+		functionality obtenerContenidoPublicacion;  
+		functionality editarDescripcion;  
+		functionality cambiarImagen; 
+		functionality cambiarPrecio;  
+		functionality editarFechaCaducidad; 
+		functionality borradoManualPublicacion;  
+		functionality borradoAutomaticoPublicacion;  
 
-            }  
-                
-            relations {  
-                sm: crearChat is_part_of m: chats;  
-                sm: leerChat is_part_of m: chats;  
-                sm: actualizarChat is_part_of m: chats;   
-                sm: eliminarChat is_part_of m: chats;   
-                sm: mostrarMapa is_part_of m: mapa;  
-                sm: actualizarMapa is_part_of m: mapa;  
-                sm: crearFiltro is_part_of m: buscador;  
-                sm: crearCuenta is_part_of m: cuenta;  
-                sm: leerCuenta is_part_of m: cuenta; 
-                sm: actualizarCuenta is_part_of m: cuenta; 
-                sm: crearPublicacion is_part_of m: publicaciones;  
-                sm: leerPublicacion is_part_of m: publicaciones; 
-                sm: actualizarPublicacion is_part_of m: publicaciones;  
-                sm: eliminarPublicacion is_part_of m: publicaciones; 				 
-                f: eliminarTexto is_part_of sm: crearChat;  
-                f: enviarTexto is_part_of sm: crearChat;  
-                f: subirFoto is_part_of sm: crearChat;  
-                f: listarConversaciones is_part_of sm: leerChat;  
-                f: obtenerContenidoConversacion is_part_of sm: leerChat; 
-                f: notificarMensaje is_part_of sm: actualizarChat;  
-                f: borradoManualConversacion is_part_of sm: eliminarChat;  
-                f: borradoAutomaticoConversacion is_part_of sm: eliminarChat;  
-                f: mostrarMarcadores is_part_of sm: mostrarMapa;  
-                f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
-                f: filtroUbicacion is_part_of sm: crearFiltro;  
-                f: filtroTienda is_part_of sm: crearFiltro;  
-                f: filtroTipoProducto is_part_of sm: crearFiltro;
-                f: registrarse is_part_of sm: crearCuenta;  
-                f: listarConfiguraciones is_part_of sm: leerCuenta;   
-                f: listarInformacion is_part_of sm: leerCuenta;  
-                f: autenticacion is_part_of sm: leerCuenta;  
-                f: modificarInformacion is_part_of sm: actualizarCuenta; 
-                f: subirFotoCuenta is_part_of sm: actualizarCuenta; 
-                f: anadirDescripcion is_part_of sm: crearPublicacion; 
-                f: anadirImagenPublicacion is_part_of sm: crearPublicacion; 
-                f: anadirCaducidad is_part_of sm: crearPublicacion; 
-                f: anadirUbicacion is_part_of sm: crearPublicacion; 
-                f: anadirCategorias is_part_of sm: crearPublicacion; 
-                f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion; 
-                f: listarPublicacion is_part_of sm: leerPublicacion; 
-                f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion; 
-                f: editarDescripcion is_part_of sm: actualizarPublicacion; 
-                f: cambiarImagen is_part_of sm: actualizarPublicacion; 
-                f: cambiarPrecio is_part_of sm: actualizarPublicacion; 
-                f: editarFechaCaducidad is_part_of sm: actualizarPublicacion; 
-                f: borradoManualPublicacion is_part_of sm: eliminarPublicacion; 
-                f: borradoAutomaticoPublicacion is_part_of sm: eliminarPublicacion; 
-            }   
-	
-		::		  
 	}  
-}  
+		
+	relations {  
+		sm: crearChat is_part_of m: chats;  
+		sm: leerChat is_part_of m: chats;  
+		sm: actualizarChat is_part_of m: chats;   
+		sm: eliminarChat is_part_of m: chats;   
+		sm: mostrarMapa is_part_of m: mapa;  
+		sm: actualizarMapa is_part_of m: mapa;  
+		sm: crearFiltro is_part_of m: buscador;  
+		sm: crearCuenta is_part_of m: cuenta;  
+		sm: leerCuenta is_part_of m: cuenta; 
+		sm: actualizarCuenta is_part_of m: cuenta; 
+		sm: crearPublicacion is_part_of m: publicaciones;  
+		sm: leerPublicacion is_part_of m: publicaciones; 
+		sm: actualizarPublicacion is_part_of m: publicaciones;  
+		sm: eliminarPublicacion is_part_of m: publicaciones; 				 
+		f: eliminarTexto is_part_of sm: crearChat;  
+		f: enviarTexto is_part_of sm: crearChat;  
+		f: subirFoto is_part_of sm: crearChat;  
+		f: listarConversaciones is_part_of sm: leerChat;  
+		f: obtenerContenidoConversacion is_part_of sm: leerChat; 
+		f: notificarMensaje is_part_of sm: actualizarChat;  
+		f: borradoManualConversacion is_part_of sm: eliminarChat;  
+		f: borradoAutomaticoConversacion is_part_of sm: eliminarChat;  
+		f: mostrarMarcadores is_part_of sm: mostrarMapa;  
+		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
+		f: filtroUbicacion is_part_of sm: crearFiltro;  
+		f: filtroTienda is_part_of sm: crearFiltro;  
+		f: registrarse is_part_of sm: crearCuenta;  
+		f: listarConfiguraciones is_part_of sm: leerCuenta;   
+		f: listarInformacion is_part_of sm: leerCuenta;  
+		f: autenticacion is_part_of sm: leerCuenta;  
+		f: modificarInformacion is_part_of sm: actualizarCuenta; 
+		f: subirFotoCuenta is_part_of sm: actualizarCuenta; 
+		f: anadirDescripcion is_part_of sm: crearPublicacion; 
+		f: anadirImagenPublicacion is_part_of sm: crearPublicacion; 
+		f: anadirCaducidad is_part_of sm: crearPublicacion; 
+		f: anadirUbicacion is_part_of sm: crearPublicacion; 
+		f: anadirCategorias is_part_of sm: crearPublicacion; 
+		f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion; 
+		f: listarPublicacion is_part_of sm: leerPublicacion; 
+		f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion; 
+		f: editarDescripcion is_part_of sm: actualizarPublicacion; 
+		f: cambiarImagen is_part_of sm: actualizarPublicacion; 
+		f: cambiarPrecio is_part_of sm: actualizarPublicacion; 
+		f: editarFechaCaducidad is_part_of sm: actualizarPublicacion; 
+		f: borradoManualPublicacion is_part_of sm: eliminarPublicacion; 
+		f: borradoAutomaticoPublicacion is_part_of sm: eliminarPublicacion; 
+	}  
 	
 ```
 
@@ -287,14 +277,14 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 
 
 
-- **Component frontend perime_gui_movil:** funciona para el uso del sistema desde un dispositivo móvil.
+- **Component frontend perime_gui_movil:** funciona para el uso del sistema desde un dispositivo como celular o tablet.
 - **Component frontend perime_gui_web:** funciona para el uso del sistema desde un navegador.
-- **Component backend perime_cuenta:** realiza las actividades requeridas en cuanto a la cuenta del usuario.
+- **Component backend perime_cuenta:** realiza las actividades requeridas para administrar la información del usuario.
 - **Component backend perime_chat:** realiza las actividades requeridas para la comunicación entre el oferente y el interesado (medio de comunicación).
 - **Component backend perime_publicacion:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
 - **Component backend perime_busqueda:** realiza las búsquedas necesarias en la base de datos y en el componente de precios.
 - **Component database perime_cuenta_chat_db:** base de datos encargada de almacenar los datos de las cuentas de los usuarios, así como de los chats entre los usuarios.
-- **Component database perime_publicacion_db:** base de datos encargada de almacenar los datos de las publicaciones y servir a búsquedas de los productos.
+- **Component database perime_publicacion_db:** base de datos encargada de almacenar los datos de las ofertas y servir a búsquedas de los productos.
 - **Component external perime_map_sdk:** componente del cual se consumirá con el fin de proporcionar una vista con mapa en las interfaces.
 - **Component external perime_losprecios_sdk:** componente del cual se obtendrá información de los productos.
 - **Connector rest_connector:** conexión rest hacia los componentes de frontend desde los componentes del backend.
