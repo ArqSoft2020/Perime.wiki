@@ -20,7 +20,7 @@ Périmé es un sistema de software que facilitara a los usuarios el intercambio 
 
 Los precios son establecidos por los usuarios los cuales realizan cada una de las publicaciones de los productos que se encuentran próximos a vencer, la idea es permitir la distribución de productos con un coste mucho menor al del mercado debido a su proximidad a caducar y para facilitar el rápido intercambio o venta de estos productos el usuario podrá visualizar en un mapa los productos que se encuentran mas cerca de su ubicación. De esta manera Périme busca evitar el desperdicio de diferentes productos alimenticios.
 
-Para poder establecer la comunicación entre los usuarios se creara un Chat directo entre compradores y vendedores mediante el cual facilitara y establecerá los mecanismos de la venta, este Chat desaparecerá una vez se concrete la venta.
+Para poder establecer la comunicación entre los usuarios se creara un Chat directo entre compradores y vendedores el cual facilitara y permitir establecer los mecanismos de la venta, este Chat desaparecerá una vez se concrete la venta.
 
 Périme tiene un objetivo social por el cual a establecido funcionalidades muy necesarias para el usuario final, describimos algunas de ellas a continuación:
 
