@@ -282,7 +282,7 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 - **Component backend perime_cuenta:** realiza las actividades requeridas para administrar la información del usuario.
 - **Component backend perime_chat:** realiza las actividades requeridas para la comunicación entre el oferente y el interesado (medio de comunicación).
 - **Component backend perime_publicacion:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
-- **Component backend perime_busqueda:** realiza las búsquedas necesarias en la base de datos y en el componente de precios.
+- **Component backend perime_busqueda:** realiza las consultas necesarias en los datos existentes en la base de datos y en el componente externo losprecios, para alimentar la información que renderiza en la GUI? o le gusta mas la anterior.
 - **Component database perime_cuenta_chat_db:** base de datos encargada de almacenar los datos de las cuentas de los usuarios, así como de los chats entre los usuarios.
 - **Component database perime_publicacion_db:** base de datos encargada de almacenar los datos de las ofertas y servir a búsquedas de los productos.
 - **Component external perime_map_sdk:** componente del cual se consumirá con el fin de proporcionar una vista con mapa en las interfaces.
