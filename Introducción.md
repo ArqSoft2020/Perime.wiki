@@ -16,17 +16,21 @@ Périmé
 
 #### 1.1.3. Descripción
 
-Los precios serán establecidos por los usuarios que realizan cada una de las publicaciones de los productos que se encuentran próximos a vencer, la idea es permitir la distribución de productos con un coste mucho menor al del mercado debido a su proximidad a caducar y evitar de esta manera el vencimiento de los mismos.
-Para poder establecer la comunicación entre los usuarios se creara un Chat directo entre los compradores y vendedores para facilitar y establecer los mecanismos de la venta, este chat desaparecerá una vez se concrete la venta.
+Périmé es un sistema de software que facilitara a los usuarios el intercambio y venta de productos de diversa índole, especialmente enfocado en aquellos productos que tengan una fecha de caducidad próxima.
 
+Los precios son establecidos por los usuarios los cuales realizan cada una de las publicaciones de los productos que se encuentran próximos a vencer, la idea es permitir la distribución de productos con un coste mucho menor al del mercado debido a su proximidad a caducar y para facilitar el rápido intercambio o venta de estos productos el usuario podrá visualizar en un mapa los productos que se encuentran mas cerca de su ubicación. De esta manera Périme busca evitar el desperdicio de diferentes productos alimenticios.
 
-- [ ] Usuarios publican las fechas de vencimiento de sus productos.
-- [ ] El usuario puede ver la ubicación de los productos en un mapa.
-- [ ] El usuario puede entablar conversación con los oferentes mediante un chat.
-- [ ] Mostrar en un mapa según la categoria seleccionada productos proximos a vencer en cercanias.
-- [ ] El usuario puede filtrar por categorías los productos que están disponibles.
-- [ ] Obtener información de los productos ya existentes en la Base de Datos registrados.
-- [ ] Los usuarios se registrarán para hacer uso de la aplicación.
+Para poder establecer la comunicación entre los usuarios se creara un Chat directo entre compradores y vendedores mediante el cual facilitara y establecerá los mecanismos de la venta, este Chat desaparecerá una vez se concrete la venta.
+
+Périme tiene un objetivo social por el cual a establecido funcionalidades muy necesarias para el usuario final, describimos algunas de ellas a continuación:
+
+- [ ] Los Usuarios publican las fechas de vencimiento de sus productos.
+- [ ] El usuario puede ver la ubicación de los productos cercanos a él en un mapa.
+- [ ] El usuario puede entablar conversación directa con los oferentes mediante un chat.
+- [ ] El usuario puede visualizar en un mapa los productos que se filtren según la categoría que haya seleccionado.
+- [ ] Se priorizaran aquellos productos que tienen una fecha de vencimiento mas cercana.
+- [ ] Al registrar un producto el usuario podrá obtener información de los mismos si estos se encuentran registrados en la Base de Datos.
+- [ ] Los usuarios deben registrarse para hacer uso de la aplicación.
 
 
 #### 1.1.4. Prototipo: #1
