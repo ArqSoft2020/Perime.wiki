@@ -130,6 +130,7 @@ decomposition_view ::
 #### 2.1.4. Descripción de la Vista:
 **Sistema de Software:** Perime
 
+1. Elementos
 **Módulos**
 
 - **CHATS:** Servicio de mensajería instantánea para permitir la comunicación entre compradores y vendedores.
@@ -209,6 +210,11 @@ decomposition_view ::
 
 - **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
 - **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra (si está habilitado en la configuración)
+
+2. Relaciones
+
+- **Es parte de (Is part of):** relación de contenencia entre un elemento padre y un elemento hijo (módulo - submódulo, módulo - funcionalidad, submódulo - funcionalidad).
+
 ### 2.2. Vista de Componentes y Conectores (C&C)
 
 #### 2.2.1. Representación Gráfica
