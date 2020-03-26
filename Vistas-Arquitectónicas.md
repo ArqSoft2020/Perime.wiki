@@ -128,10 +128,9 @@ decomposition_view ::
 
 
 #### 2.1.4. Descripción de la Vista:
-**Sistema de Software:** Perime
+##### 1. Elementos
 
-1. Elementos
-**Módulos**
+###### Módulos
 
 - **CHATS:** Servicio de mensajería instantánea para permitir la comunicación entre compradores y vendedores.
 - **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
