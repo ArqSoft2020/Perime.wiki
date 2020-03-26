@@ -138,7 +138,7 @@ decomposition_view ::
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
 - **PUBLICACIONES:** Servicio de plataforma pública de productos
 
-**Submódulos**
+###### Submódulos
 
 - **CREAR CHAT:** Se realizan las configuraciones necesarias entre 2 clientes y el servidor para abrir un canal de comunicación.
 - **LEER CHAT:**  Se realiza una petición que permita obtener toda la información de un canal de comunicación entre 2 clientes.
@@ -159,7 +159,7 @@ decomposition_view ::
 - **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
 - **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
 
-**Funcionalidades**
+###### Funcionalidades
 
 - **Enviar Texto:** Enviar Cadenas de texto por un canal de comunicación entre dos clientes.
 - **Eliminar Texto:** Borrar una Cadena de caracteres enviada por un canal de comunicación entre dos clientes.
@@ -202,7 +202,7 @@ decomposition_view ::
 
 
 
-- **Editar Descripción:**Actualizar Campo Descripción de una publicación para cambiar la información de la publicidad, ya antes subida.
+- **Editar Descripción:** Actualizar Campo Descripción de una publicación para cambiar la información de la publicidad, ya antes subida.
 - **Cambiar Imagen:** Actualizar el archivo de imagen que representa el producto publicado.
 - **Cambiar Precio:** Actualizar el valor numérico de costo del producto publicado
 - **Editar Fecha Caducidad:** Actualizar campo para la fecha de vencimiento del producto.
@@ -210,9 +210,9 @@ decomposition_view ::
 - **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
 - **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra (si está habilitado en la configuración)
 
-2. Relaciones
+##### 2. Relaciones
 
-- **Es parte de (Is part of):** relación de contenencia entre un elemento padre y un elemento hijo (módulo - submódulo, módulo - funcionalidad, submódulo - funcionalidad).
+- **Es parte de (Is part of):** Relación de contenencia entre un elemento padre y un elemento hijo (módulo - submódulo, módulo - funcionalidad, submódulo - funcionalidad).
 
 ### 2.2. Vista de Componentes y Conectores (C&C)
 
