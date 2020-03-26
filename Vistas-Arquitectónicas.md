@@ -146,7 +146,7 @@ decomposition_view ::
 - **ELIMINAR CHAT:** Acción de Borrar los datos completos de uno de los canales de comunicación.
 
 - **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
-- **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación del área geográfica que es visualizada el usuario.
+- **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación de el área geográfica que es visualizada el usuario.
 
 - **CREAR FILTRO:** Selecciona un conjunto de publicaciones a partir del cumplimiento de N variables.
 
