@@ -1,1 +1,1 @@
-Welcome to the Perime wiki!
+Welcome to the Périmé wiki!
