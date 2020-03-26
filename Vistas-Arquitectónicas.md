@@ -128,86 +128,87 @@ decomposition_view ::
 
 
 #### 2.1.4. Descripción de la Vista:
-**Sistema de Software:** Périmé
+**Sistema de Software:** Perime
 
 **Módulos**
 
-- **CHATS:** Sistema de Chats
-- **MAPA:** Interfaz de Mapa
-- **BUSCADOR:** Sistema de Filtros
-- **CUENTA:** Sistema de Autenticación
-- **PUBLICACIONES:** Compartir Información de Productos
+- **CHATS:** Servicio de mensajería instantánea para permitir la comunicación entre compradores y vendedores.
+- **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
+- **BUSCADOR:** Servicio de filtrado de contenido de publicaciones por N variables.
+- **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
+- **PUBLICACIONES:** Servicio de plataforma pública de productos
 
 **Submódulos**
 
-- **CREAR CHAT:** Acción de Inicializar un Chat
-- **LEER CHAT:**  Acción de obtener un chat
-- **ACTUALIZAR CHAT:** Acción de refrescar el estado de un chat
-- **ELIMINAR CHAT:** Acción de Borrar los Datos de un Chat del Sistema
+- **CREAR CHAT:** Se realizan las configuraciones necesarias entre 2 clientes y el servidor para abrir un canal de comunicación.
+- **LEER CHAT:**  Se realiza una petición que permita obtener toda la información de un canal de comunicación entre 2 clientes.
+- **ACTUALIZAR CHAT:** Se realiza un cambio de estado en uno de los canales de comunicación a uno de notificación.
+- **ELIMINAR CHAT:** Acción de Borrar los datos completos de uno de los canales de comunicación.
 
-- **MOSTRAR MAPA:** Acción de Renderizar Mapa y Datos
-- **ACTUALIZAR MAPA:** Acción de Reubicar Datos
+- **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
+- **ACTUALIZAR MAPA:** Se realiza una reubicación de todos los marcadores y zonas de calor nuevos y antiguos en tiempo real.
 
-- **CREAR FILTRO:** Acción de obtener ciertas publicaciones específicas
+- **CREAR FILTRO:** Selecciona un conjunto de publicaciones a partir del cumplimiento de N variables.
 
-- **CREAR CUENTA:** Acción de iniciar una cuenta de usuario
-- **LEER CUENTA:** Acción de obtener los datos de una cuenta de usuario
-- **ACTUALIZAR CUENTA:** Acción de modificar datos de cuenta
+- **CREAR CUENTA:** Prepara un perfil de usuario para un cliente dentro del sistema.
+- **LEER CUENTA:** Realiza una petición para obtener toda la información de un perfil de usuario específico.
+- **ACTUALIZAR CUENTA:** Realiza una petición para modificar una variable de una cuenta de usuario específica.
 
-- **CREAR PUBLICACIÓN:** Acción de construir datos sobre un producto
-- **LEER PUBLICACIÓN:** Acción de obtener datos de un producto
-- **ACTUALIZAR PUBLICACIÓN:** Acción de Modificar datos de un producto
-- **ELIMINAR PUBLICACIÓN:** Acción de Borrar Publicación del Sistema
+- **CREAR PUBLICACIÓN:** Prepara un esquema para la creación de un producto dentro del sistema.
+- **LEER PUBLICACIÓN:** Realiza una petición para obtener toda la información de un producto específico.
+- **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
+- **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
 
 **Funcionalidades**
 
-- **Enviar Texto:** Enviar Caracteres de texto por un canal entre dos usuarios
-- **Eliminar Texto:** Borrar una Cadena de caracteres enviada por un canal de comunicación
-- **Subir Foto:** Enviar Archivo de tipo Imagen por un canal entre dos usuarios.
+- **Enviar Texto:** Enviar Cadenas de texto por un canal de comunicación entre dos clientes.
+- **Eliminar Texto:** Borrar una Cadena de caracteres enviada por un canal de comunicación entre dos clientes.
+- **Subir Foto:** Enviar Archivo de tipo Imagen por un canal de comunicación entre dos clientes.
 
-- **Listar Conversación:** Mostrar todas los canales creados por un Usuario
-- **Obtener Contenido Conversación:** Cargar Textos e Imágenes de un canal
+- **Listar Conversación:** Muestra todos los canales de comunicación creados por el cliente actual.
+- **Obtener Contenido Conversación:** Realizar una petición para obtener toda la información de un canal de comunicación del cliente actual.
 
-- **Notificar Mensaje:** Alertar de un nuevo mensaje en el canal
+- **Notificar Mensaje:** Refrescar la interfaz gráfica para alertar de un nuevo mensaje entrante al canal de comunicación de un cliente.
 
-- **Borrado Manual Conversación:** Eliminado de un canal mediante un botón
-- **Borrado Automático Conversación:** Eliminado de un canal después de validado una compra
+- **Borrado Manual Conversación:** Eliminado de un canal de comunicación mediante un botón desde la interfaz gráfica.
+- **Borrado Automático Conversación:** Eliminado de un canal de comunicación de manera inmediata disparado después de validarse una compra.
 
-- **Mostrar Marcadores:** Renderizar Puntos en el Mapa con una figura marcador
-- **Mostrar Mapa de Calor:** Renderizar zonas de alta medida de variables por calor
+- **Mostrar Marcadores:** Renderizar puntos en el Mapa con una figura de tipo marcador.
+- **Mostrar Mapa de Calor:** Renderizar zonas de alta medida de variables en el Mapa por calor.
 - **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o Calor en tiempo Real
 
-- **Filtro Ubicación:** Formulario de Filtro mediante opción de Ubicación
-- **Filtro Tiendas:** Formulario de Filtro mediante opción de Tiendas
-- **Filtro Tipo de Productos:** Formulario de Filtro mediante opción de Tipo de Productos.
+- **Filtro Ubicacion:** Obtener publicaciones específicas mediante la variable ubicación a través de un formulario.
+- **Filtro Tiendas:** Obtener publicaciones específicas mediante la variable tiendas a través de un formulario.
+- **Filtro Tipo de Productos:** Obtener publicaciones específicas mediante la variable productos a través de un formulario.
 
-- **Registrarse:** Crear una cuenta dentro de la aplicación
+- **Registrarse:** Proceso de obtención de información, verificación, y construcción de un perfil de usuario para un cliente.
 
-- **Listar Configuraciones:** Mostrar ítems de configuración establecidos
-- **Listar Información:** Mostrar los datos básicos de una cuenta de usuario en perfil y configuración
-- **Autenticarse:** Obtener toda la información de un usuario
+- **Listar Configuraciones:** Mostrar todos los ítems de configuración disponibles para un perfil de usuario.
+- **Listar Información:** Mostrar todos los datos básicos de un perfil de usuario al publico.
+- **Autenticarse:** Realizar una petición para obtener un token de autenticación y la información de un perfil de usuario mediante correo y contraseña.
 
-- **Modificar Información:** Actualizar un dato específico de un usuario mediante un formulario
-- **Subir Foto Cuenta:** Actualizar la Foto de Perfil de un usuario mediante un formulario
+- **Modificar Información usuario:** Realizar una petición para modificar un campo específico del perfil de usuario de un cliente.
+- **Subir Foto Cuenta:** Realizar el cambio de la Imagen de un perfil de usuario mediante una petición cargándola por un formulario.
 
-- **Añadir Descripción:** Campo de descripción para la creación de un producto
-- **Añadir Imagen Publicación:** campo de Imagen para la creación de un producto
-- **Añadir Caducidad:** Campo de fecha para la creación de un producto
-- **Añadir Ubicación:** Campo de coordenadas para la creación de un producto
-- **Añadir Categorías:** Campo de categorías para la creación de un producto
-- **Seleccionar Producto Ya existente:** Campo de reutilización de un perfil de producto
+- **Añadir Descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
+- **Añadir Imagen Publicación:  **Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
+- **Añadir Caducidad:** Introducir una fecha límite de consumo de un producto que se va a publicar mediante un campo de fecha.
+- **Añadir Ubicación:** Introducir unas coordenadas de un producto que se va a publicar mediante el mapa.
+- **Añadir Categorías:** Introducir una etiqueta para un producto que se va a publicar mediante un selector.
+- **Seleccionar Producto Ya existente:** Campo donde se pueden seleccionar productos previos en el que ya está la descripción y detalle del producto a subir, con esto se puede evitar tener que buscar la especificación del producto que publique.
 
-- **Listar Publicación:** Mostrar todas las publicaciones de una zona
-- **Obtener Contenido Publicación:** Obtener todos los datos de una publicación
+- **Listar Publicación:** Consultar las publicaciones creadas por el usuario, donde se muestra ubicación, imagen y descripción
+- **Obtener Contenido Publicación:** Realizar una petición que obtenga toda la información de una publicación específica.
 
-- **Editar Descripción:** Actualizar Campo Descripción de una publicación
-- **Cambiar Imagen:** Actualizar la Imagen de una publicación
-- **Cambiar Precio:** Actualizar el campo Precio de una publicación
-- **Editar Fecha Caducidad:** Actualizar campo fecha de caducidad
 
-- **Borrado Manual de publicación:** Eliminar todos los datos de una publicación mediante un botón
-- **Borrado Automático de publicación:** Eliminar todos los datos de una publicación al concretarse una compra si está habilitado
 
+- **Editar Descripción:**Actualizar Campo Descripción de una publicación para cambiar la información de la publicidad, ya antes subida.
+- **Cambiar Imagen:** Actualizar el archivo de imagen que representa el producto publicado.
+- **Cambiar Precio:** Actualizar el valor numérico de costo del producto publicado
+- **Editar Fecha Caducidad:** Actualizar campo para la fecha de vencimiento del producto.
+
+- **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
+- **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra (si está habilitado en la configuración)
 ### 2.2. Vista de Componentes y Conectores (C&C)
 
 #### 2.2.1. Representación Gráfica
