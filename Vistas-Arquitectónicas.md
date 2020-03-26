@@ -173,22 +173,22 @@ decomposition_view ::
 - **Borrado Manual Conversación:** Eliminado de un canal de comunicación mediante un botón desde la interfaz gráfica.
 - **Borrado Automático Conversación:** Eliminado de un canal de comunicación de manera inmediata disparado después de validarse una compra.
 
-- **Mostrar Marcadores:** Renderizar puntos en el Mapa con una figura de tipo marcador.
-- **Mostrar Mapa de Calor:** Renderizar zonas de alta medida de variables en el Mapa por calor.
-- **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o Calor en tiempo Real
+- **Mostrar Marcadores:** Ubicar figuras en el Mapa que representan la ubicación de un producto asociado a una publicación.
+- **Mostrar Mapa de Calor:** Colorear en el mapa zonas de alta proliferación de marcadores con un color de una tonalidad mas alta y en zonas de baja proliferación con un color de una tonalidad baja.
+- **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o puntos de calor en tiempo Real.
 
 - **Filtro Ubicacion:** Obtener publicaciones específicas mediante la variable ubicación a través de un formulario.
-- **Filtro Tiendas:** Obtener publicaciones específicas mediante la variable tiendas a través de un formulario.
-- **Filtro Tipo de Productos:** Obtener publicaciones específicas mediante la variable productos a través de un formulario.
+- **Filtro Tiendas:** Obtener publicaciones específicas asociadas directamente a una tienda.
+- **Filtro Tipo de Productos:** Obtener publicaciones coincidentes respecto a la categoría de la publicación que se busca.
 
-- **Registrarse:** Proceso de obtención de información, verificación, y construcción de un perfil de usuario para un cliente.
+- **Registrarse:** Proceso de obtención de información, verificación y construcción de un perfil de usuario.
 
 - **Listar Configuraciones:** Mostrar todos los ítems de configuración disponibles para un perfil de usuario.
 - **Listar Información:** Mostrar todos los datos básicos de un perfil de usuario al publico.
-- **Autenticarse:** Realizar una petición para obtener un token de autenticación y la información de un perfil de usuario mediante correo y contraseña.
+- **Autenticarse:** Realizar una petición para obtener un token de autenticación el cual le permita acceder a su información mediante la validación de un correo electronico y una contraseña.
 
 - **Modificar Información usuario:** Realizar una petición para modificar un campo específico del perfil de usuario de un cliente.
-- **Subir Foto Cuenta:** Realizar el cambio de la Imagen de un perfil de usuario mediante una petición cargándola por un formulario.
+- **Subir Foto Cuenta:** Realizar el cambio de la Imagen de su perfil de usuario realizando la carga de dicha imagen mediante un formulario.
 
 - **Añadir Descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
 - **Añadir Imagen Publicación:** Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
