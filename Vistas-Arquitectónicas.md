@@ -146,7 +146,7 @@ decomposition_view ::
 - **ELIMINAR CHAT:** Acción de Borrar los datos completos de uno de los canales de comunicación.
 
 - **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
-- **ACTUALIZAR MAPA:** Se realiza una reubicación de todos los marcadores y zonas de calor nuevos y antiguos en tiempo real.
+- **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación del área geográfica que es visualizada el usuario.
 
 - **CREAR FILTRO:** Selecciona un conjunto de publicaciones a partir del cumplimiento de N variables.
 
@@ -161,7 +161,7 @@ decomposition_view ::
 
 ###### Funcionalidades
 
-- **Enviar Texto:** Enviar Cadenas de texto por un canal de comunicación entre dos clientes.
+- **Enviar Texto:** Mandar cadenas de texto por un canal de comunicación entre dos clientes.
 - **Eliminar Texto:** Borrar una Cadena de caracteres enviada por un canal de comunicación entre dos clientes.
 - **Subir Foto:** Enviar Archivo de tipo Imagen por un canal de comunicación entre dos clientes.
 
