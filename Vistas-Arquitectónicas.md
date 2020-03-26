@@ -191,7 +191,7 @@ decomposition_view ::
 - **Subir Foto Cuenta:** Realizar el cambio de la Imagen de un perfil de usuario mediante una petición cargándola por un formulario.
 
 - **Añadir Descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
-- **Añadir Imagen Publicación:  **Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
+- **Añadir Imagen Publicación:** Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
 - **Añadir Caducidad:** Introducir una fecha límite de consumo de un producto que se va a publicar mediante un campo de fecha.
 - **Añadir Ubicación:** Introducir unas coordenadas de un producto que se va a publicar mediante el mapa.
 - **Añadir Categorías:** Introducir una etiqueta para un producto que se va a publicar mediante un selector.
