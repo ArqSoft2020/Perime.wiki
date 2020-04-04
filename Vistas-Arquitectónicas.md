@@ -132,18 +132,12 @@ decomposition_view ::
 
 ###### Módulos
 
-- **CHATS:** Servicio de mensajería instantánea para permitir la comunicación entre compradores y vendedores.
 - **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
 - **BUSCADOR:** Servicio de filtrado de contenido de publicaciones por N variables.
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
 - **PUBLICACIONES:** Servicio de plataforma pública de productos
 
 ###### Submódulos
-
-- **CREAR CHAT:** Se realizan las configuraciones necesarias entre 2 clientes y el servidor para abrir un canal de comunicación.
-- **LEER CHAT:**  Se realiza una petición que permita obtener toda la información de un canal de comunicación entre 2 clientes.
-- **ACTUALIZAR CHAT:** Se realiza un cambio de estado en uno de los canales de comunicación a uno de notificación.
-- **ELIMINAR CHAT:** Acción de Borrar los datos completos de uno de los canales de comunicación.
 
 - **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
 - **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación de el área geográfica que es visualizada el usuario.
