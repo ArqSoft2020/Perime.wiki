@@ -4,10 +4,6 @@
 
 ###  1.1. Sistema de Software
 
-El objetivo del sistema es permitir a los usuarios intercambiar y vender productos de diversa índole que estén próximos a vencer.
-
-El proyecto *Périmé* consiste en un Mapa que tendrá filtros para apoyar la visualización de los diferentes tipos de productos disponibles en una área del mapa seleccionada, así como de los que se encuentran en su cercanía. El usuario podrá tener contacto por medio de un chat con el oferente para acordar tanto precios como el sitio de encuentro para la entrega del producto.
-
 #### 1.1.1. Nombre 
 Périmé
 #### 1.1.2. Logo
@@ -15,8 +11,9 @@ Périmé
 ![LogoPerime](https://github.com/ArqSoft2020/Perime/blob/master/Images/Logo.png?raw=true)
 
 #### 1.1.3. Descripción
+El objetivo del sistema es permitir a los usuarios intercambiar y vender productos de diversa índole que estén próximos a vencer.
 
-Périmé es un sistema de software que facilita a los usuarios el intercambio y venta de productos de diversa índole, especialmente enfocado en aquellos productos que tengan una fecha de caducidad próxima.
+El proyecto *Périmé* consiste en un Mapa que tendrá filtros para apoyar la visualización de los diferentes tipos de productos disponibles en una área del mapa seleccionada, así como de los que se encuentran en su cercanía. El usuario podrá tener contacto por medio de un chat con el oferente para acordar tanto precios como el sitio de encuentro para la entrega del producto.
 
 Los precios son establecidos por los usuarios, los cuales realizan cada una de las publicaciones de los productos. La idea es permitir la distribución de productos con un coste mucho menor al del mercado debido a su proximidad a caducar y para facilitar el rápido intercambio o venta de estos productos. El usuario podrá visualizar en un mapa los productos que se encuentran más cerca de su ubicación. De esta manera Périme busca evitar el desperdicio de diferentes productos alimenticios.
 
