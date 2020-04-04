@@ -17,15 +17,10 @@
 decomposition_view ::  
 		
 	elements {  
-		module chats;  
 		module mapa;  
 		module buscador; 
 		module cuenta; 
 		module publicaciones; 
-		submodule crearChat;  
-		submodule leerChat;  
-		submodule actualizarChat;  
-		submodule eliminarChat;  
 		submodule mostrarMapa;  
 		submodule actualizarMapa;  
 		submodule crearCuenta;  
@@ -74,10 +69,6 @@ decomposition_view ::
 	}  
 		
 	relations {  
-		sm: crearChat is_part_of m: chats;  
-		sm: leerChat is_part_of m: chats;  
-		sm: actualizarChat is_part_of m: chats;   
-		sm: eliminarChat is_part_of m: chats;   
 		sm: mostrarMapa is_part_of m: mapa;  
 		sm: actualizarMapa is_part_of m: mapa;  
 		sm: crearFiltro is_part_of m: buscador;  
@@ -88,15 +79,7 @@ decomposition_view ::
 		sm: leerPublicacion is_part_of m: publicaciones; 
 		sm: actualizarPublicacion is_part_of m: publicaciones;  
 		sm: eliminarPublicacion is_part_of m: publicaciones; 				 
-		f: eliminarTexto is_part_of sm: crearChat;  
-		f: enviarTexto is_part_of sm: crearChat;  
-		f: subirFoto is_part_of sm: crearChat;  
-		f: listarConversaciones is_part_of sm: leerChat;  
-		f: obtenerContenidoConversacion is_part_of sm: leerChat; 
-		f: notificarMensaje is_part_of sm: actualizarChat;  
-		f: borradoManualConversacion is_part_of sm: eliminarChat;  
-		f: borradoAutomaticoConversacion is_part_of sm: eliminarChat;  
-		f: mostrarMarcadores is_part_of sm: mostrarMapa;  
+	        f: mostrarMarcadores is_part_of sm: mostrarMapa;  
 		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
 		f: filtroUbicacion is_part_of sm: crearFiltro;  
 		f: filtroTienda is_part_of sm: crearFiltro;  
@@ -230,10 +213,8 @@ component_and_connector_view ::
 		component frontend perime_gui_movil; 
 		component frontend perime_gui_web; 
 		component backend perime_cuenta; 
-		component backend perime_chat; 
 		component backend perime_publicacion; 
 		component backend perime_busqueda; 
-		component database perime_cuenta_chat_db; 
 		component database perime_publicacion_db; 
 		component external perime_map_sdk; 
 		component external perime_losprecios_sdk; 
@@ -244,15 +225,11 @@ component_and_connector_view ::
 
 	relations { 
 		attachment (rest_connector: perime_gui_movil, perime_cuenta); 
-		attachment (rest_connector: perime_gui_movil, perime_chat); 
 		attachment (rest_connector: perime_gui_movil, perime_publicacion); 
 		attachment (rest_connector: perime_gui_movil, perime_busqueda); 
 		attachment (rest_connector: perime_gui_web, perime_cuenta); 
-		attachment (rest_connector: perime_gui_web, perime_chat); 
 		attachment (rest_connector: perime_gui_web, perime_publicacion); 
 		attachment (rest_connector: perime_gui_web, perime_busqueda); 
-		attachment (database_connector: perime_cuenta, perime_cuenta_chat_db); 
-		attachment (database_connector: perime_chat, perime_cuenta_chat_db); 
 		attachment (database_connector: perime_publicacion, perime_publicacion_db); 
 		attachment (database_connector: perime_busqueda, perime_publicacion_db); 
 		attachment (external_connector: perime_map_sdk, perime_gui_movil); 
@@ -281,10 +258,8 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 - **Component frontend perime_gui_movil:** funciona para el uso del sistema desde un dispositivo como celular o tablet.
 - **Component frontend perime_gui_web:** funciona para el uso del sistema desde un navegador.
 - **Component backend perime_cuenta:** realiza las actividades requeridas para administrar la información del usuario.
-- **Component backend perime_chat:** realiza las actividades requeridas para la comunicación entre el oferente y el interesado (medio de comunicación).
 - **Component backend perime_publicacion:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
 - **Component backend perime_busqueda:** realiza las consultas necesarias en los datos existentes en la base de datos y en el componente externo losprecios, para alimentar la información que renderiza en la GUI.
-- **Component database perime_cuenta_chat_db:** base de datos encargada de almacenar los datos de las cuentas de los usuarios, así como de los chats entre los usuarios.
 - **Component database perime_publicacion_db:** base de datos encargada de almacenar los datos de las ofertas y servir a búsquedas de los productos.
 - **Component external perime_map_sdk:** componente del cual se consumirá con el fin de proporcionar una vista con mapa en las interfaces.
 - **Component external perime_losprecios_sdk:** componente del cual se obtendrá información de los productos.
@@ -299,15 +274,11 @@ Finalmente, se presentan las relaciones de la vista C&C
 
 
 - **Attachment (rest_connector: perime_gui_movil, perime_cuenta):** relación que permite el intercambio de información entre la interfaz móvil y el componente de cuenta. Esto por medio de rest.
-- **Attachment (rest_connector: perime_gui_movil, perime_chat):** relación que permite el intercambio de información entre la interfaz móvil y el componente de chat. Esto por medio de rest.
 - **Attachment (rest_connector: perime_gui_movil, perime_publicacion):** relación que permite el intercambio de información entre la interfaz móvil y el componente de publicación. Esto por medio de rest.
 - **Attachment (rest_connector: perime_gui_movil, perime_busqueda):** relación que permite el intercambio de información entre la interfaz móvil y el componente de búsqueda. Esto por medio de rest.
 - **Attachment (rest_connector: perime_gui_web, perime_cuenta):** relación que permite el intercambio de información entre la interfaz web y el componente de cuenta. Esto por medio de rest.
-- **Attachment (rest_connector: perime_gui_web, perime_chat):** relación que permite el intercambio de información entre la interfaz web y el componente de chat. Esto por medio de rest.
 - **Attachment (rest_connector: perime_gui_web, perime_publicacion):** relación que permite el intercambio de información entre la interfaz web y el componente de publicación. Esto por medio de rest.
 - **Attachment (rest_connector: perime_gui_web, perime_busqueda):** relación que permite el intercambio de información entre la interfaz webl y el componente de búsqueda. Esto por medio de rest.
-- **Attachment (database_connector: perime_cuenta, perime_cuenta_chat_db):** relación que permite las operaciones CRUD referentes a la cuenta en la base de datos “cuenta_chat_db”.
-- **Attachment (database_connector: perime_chat, perime_cuenta_chat_db):** relación que permite las operaciones CRUD referentes al chat en la base de datos “cuenta_chat_db”.
 - **Attachment (database_connector: perime_publicacion,perime_publicacion_db):** relación que permite las operaciones CRUD referentes a la publicación en la base de datos “publicacion_db”.
 - **Attachment (database_connector: perime_busqueda, perime_publicacion_db):** relación que permite las operaciones CRUD referentes a la búsqueda en la base de datos “publicacion_db”.
 - **Attachment (external_connector: perime_map_sdk, perime_gui_movil):** relación que permite usar mapas en la interfaz móvil.
