@@ -118,7 +118,8 @@ decomposition_view ::
 - **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
 - **BUSCADOR:** Servicio de filtrado de contenido de publicaciones por N variables.
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
-- **PUBLICACIONES:** Servicio de plataforma pública de productos
+- **PUBLICACIONES:** Servicio de plataforma pública de productos.
+- **ARCHIVOS: Servicio de gestión de archivos del sistema.
 
 ###### Submódulos
 
@@ -187,17 +188,24 @@ decomposition_view ::
 - **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
 - **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra (si está habilitado en la configuración)
 
-##### 2. Relaciones
 
 - **Es parte de (Is part of):** Relación de contenencia entre un elemento padre y un elemento hijo (módulo - submódulo, módulo - funcionalidad, submódulo - funcionalidad).
 
-### 2.2. Vista de Componentes y Conectores (C&C)
+### 2.2. Vista de Modelo de Datos
 
-#### 2.2.1. Representación Gráfica
+#### 2.2.1. Representación Gráfica.
+
+#### 2.2.2. Representación en Sarch.
+
+2.2.3. Descripción de la Vista (descripción de los elementos y las relaciones de la vista
+arquitectónica)
+### 2.3. Vista de Componentes y Conectores (C&C)
+
+#### 2.3.1. Representación Gráfica
 
 ![Vista de Componentes y Conectores (C&C)](https://trello-attachments.s3.amazonaws.com/5e840c348a6f0a67597f80a2/5e840d1f3654d825a83adf2a/bff1aa2c1e04f61ec47da4686ff1631d/Vistas-View_C%26C.png)
 
-#### 2.2.2. Representación en Sarch
+#### 2.3.2. Representación en Sarch
 
 ```
 	
@@ -240,7 +248,7 @@ component_and_connector_view ::
 
 ```
 
-#### 2.2.3. Descripción de la Vista (descripción de los elementos y las relaciones de la vista arquitectónica)
+#### 2.3.3. Descripción de la Vista (descripción de los elementos y las relaciones de la vista arquitectónica)
 
 Existen cuatro tipos de de componentes. A continuación, la descripción de cada uno de ellos.
 
@@ -282,6 +290,6 @@ Finalmente, se presentan las relaciones de la vista C&C
 - **Attachment (database_connector: perime_publicacion,perime_publicacion_db):** relación que permite las operaciones CRUD referentes a la publicación en la base de datos “publicacion_db”.
 - **Attachment (database_connector: perime_busqueda, perime_publicacion_db):** relación que permite las operaciones CRUD referentes a la búsqueda en la base de datos “publicacion_db”.
 - **Attachment (external_connector: perime_map_sdk, perime_gui_movil):** relación que permite usar mapas en la interfaz móvil.
-- **Attachment (external_connector: perime_map_sdk, perime_gui_web):** relación que permite usar mapas en la interfaz web.
+- **Attachment (external_connector: perime_map_sdk, perime_gui_web):** relación que permite usar mapas en la interfaz web  de los clientes.
 - **Attachment (external_connector: perime_map_sdk, perime_busqueda):** relación que permite integrar las búsquedas en los mapas.
 - **Attachment (external_connector: perime_losprecios_sdk, perime_busqueda):** relación que permite usar la informacion de la pagina web *losprecios.co* acerca de los productos y sus caracteristicas.
