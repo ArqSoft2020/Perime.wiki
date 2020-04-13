@@ -197,8 +197,14 @@ decomposition_view ::
 
 #### 2.2.2. Representación en Sarch.
 
-2.2.3. Descripción de la Vista (descripción de los elementos y las relaciones de la vista
-arquitectónica)
+#### 2.2.3. Descripción de la Vista de datos
+- **Publicación:** 
+- **Categoria:** 
+- **Producto:** 
+- **Multimedia:** 
+- **Usuario:** 
+
+
 ### 2.3. Vista de Componentes y Conectores (C&C)
 
 #### 2.3.1. Representación Gráfica
