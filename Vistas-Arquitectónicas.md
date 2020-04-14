@@ -3,7 +3,7 @@
 ### 2.1. Vista de Descomposición
 
 #### 2.1.1. Representación en Grafo
-![Vista grafo](https://trello-attachments.s3.amazonaws.com/5e840dde32e1a87fb7895d32/1199x540/3a7a031626b0a2109065e8a0bea03490/Vistas-Vista_Grafo_.png)
+![Vista grafo](https://trello.com/1/cards/5e76614998d5a0274153f158/attachments/5e953c9b77e96e673ef455ee/previews/download?backingUrl=https%3A%2F%2Ftrello-attachments.s3.amazonaws.com%2F5e72ba9a1407707c8c6498c5%2F5e76614998d5a0274153f158%2F88afa0e3beeabbdd290ce98e9df4411f%2FVistas-Vista_Grafo_.png)
 
 #### 2.1.2. Representación en Cajas
 
