@@ -1,5 +1,6 @@
 
-# ![Logo Unal](https://unal.edu.co/typo3conf/ext/unal_skin_default/Resources/Public/images/escudoUnal_black.png)
+# <center>![Logo Unal](https://unal.edu.co/typo3conf/ext/unal_skin_default/Resources/Public/images/escudoUnal_black.png)</center>
+
 
 ### Périmé - Proyecto de la asignatura Arquitectura de Software 2020-01
 Integrantes:

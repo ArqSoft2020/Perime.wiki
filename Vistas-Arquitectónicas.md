@@ -118,7 +118,7 @@ decomposition_view ::
 - **BUSCADOR:** Servicio de filtrado de contenido de publicaciones por N variables.
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
 - **PUBLICACIONES:** Servicio de plataforma pública de productos.
-- **ARCHIVOS: Servicio de gestión de archivos del sistema.
+- **ARCHIVOS:** Servicio de gestión de archivos del sistema.
 
 ###### Submódulos
 
