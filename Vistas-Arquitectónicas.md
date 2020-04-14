@@ -336,7 +336,7 @@ data_model_view ::
 - **Categoria:** 
 - **Producto:** 
 - **Multimedia:** 
-- **Usuario:** 
+- **Usuario:** La entidad User es la encargada de mantener la información de los usuarios y la permite realizar el login del mismo. Para ello, esta consta de atributos como nombre de usuario, celular, dirección, correo electrónico y contraseña.
 
 
 ### 2.3. Vista de Componentes y Conectores (C&C)
