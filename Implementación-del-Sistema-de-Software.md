@@ -2,11 +2,5 @@
 https://youtu.be/Bh7Xrvk73no
 
 ## Repositorios
-* Componente de publicacion
- >https://git
-* Componente de Busqueda
- >https://gitlab.com/kigama/busqueda_perime
-* Componente de usuario
- >https://git
-* Componente de Archivos
- >https://git
+* Componentes publuicados en la organización
+ >https://github.com/ArqSoft2020
