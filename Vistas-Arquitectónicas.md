@@ -332,9 +332,9 @@ data_model_view ::
 
 #### 2.2.3. Descripción de la Vista de datos
 - **Publicación:** Es el Elemento ( _documento en MongoDB_ ) que almacenara las cualidades de un producto el cual el usuario desea vender ó intercambiar mediante nuestra plataforma, también se almacenan en este las indicaciones provistas para realizar la venta o intercambio del producto.
-- **Categoria:** 
-- **Producto:** 
-- **Multimedia:** 
+- **Producto:** La entidad productos esta encargada de representar el producto, tiene asociado un nombre de producto como tambien una descripción 
+- **Categoria:** La entidad Categoria esta asociada a uno o mas productos. Cada categoria tiene un nombre y tipo. Esta entidad permite realizar filtrados de los productos.
+- **Archivos:** La entidad permite trabajar con archivos, esta es consumida por Publicación y por Usuario.
 - **Usuario:** La entidad User es la encargada de mantener la información de los usuarios y la permite realizar el login del mismo. Para ello, esta consta de atributos como nombre de usuario, celular, dirección, correo electrónico y contraseña.
 - **Ubicacion:** El modelo ubicacion se encarga de llamar las direcciones del usuario, para luego desplegar esta informacion dentro de un mapa. Para ello consta de atributos como, id del usuario, nombre de usuario, direccion del usuario, nombre de la publicacion, id de la publicacion, direccion donde se recoge el producto y la fecha de la publicacion.
 
