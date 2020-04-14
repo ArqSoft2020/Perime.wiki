@@ -194,7 +194,11 @@ decomposition_view ::
 ### 2.2. Vista de Modelo de Datos
 
 #### 2.2.1. Representación Gráfica.
-
+![Busqueda](https://trello-attachments.s3.amazonaws.com/5e8beb1714b4c36b07c59879/201x294/d5fb556d3e111a37684b8a1cf03ef3c0/Busqueda.png)
+![Multimedia](https://trello-attachments.s3.amazonaws.com/5e8beb11601bf4534d013cec/201x186/1ba46445fbd8ee1b65a68ad5a698c796/archivos.png)
+![Publicaciones](https://trello-attachments.s3.amazonaws.com/5e8beaf50f1fde15e6a19c17/161x290/d74e278d49f852c74cc17b7d1cb659cf/Publicaciones.png)
+![usuario](https://trello-attachments.s3.amazonaws.com/5e8beb01e622db0d1b166054/261x186/f42e288890355790f2d9aea4e13362d3/Usuario.png)
+![Comentarios](https://trello-attachments.s3.amazonaws.com/5e8beb194004c93ab04f9f61/201x160/0e076aabb43e1b0693945083dc144d8b/Comentarios.png)
 #### 2.2.2. Representación en Sarch.
 
 ```
