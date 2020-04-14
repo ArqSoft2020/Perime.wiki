@@ -7,7 +7,7 @@
 
 #### 2.1.2. Representación en Cajas
 
-![Vista Caja](https://trello-attachments.s3.amazonaws.com/5e840dde32e1a87fb7895d32/1200x1690/b64c3f9ae14138383dce67022aab77a4/Vistas-Vista_Cajas.png)
+![Vista Caja](https://trello.com/1/cards/5e766149d9dde77c4c40f3b0/attachments/5e953d5280c8aa680c502f10/previews/download?backingUrl=https%3A%2F%2Ftrello-attachments.s3.amazonaws.com%2F5e72ba9a1407707c8c6498c5%2F5e766149d9dde77c4c40f3b0%2F710b27ea78aeaf849a451a0727cdc352%2FVistas-Vista_Cajas.png)
 
 #### 2.1.3. Representación en Sarch
 
