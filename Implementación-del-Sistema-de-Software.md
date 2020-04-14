@@ -1,5 +1,5 @@
 # Video del Sistema de Software Perime
- >enlace
+https://youtu.be/Bh7Xrvk73no
 
 ## Repositorios
 * Componente de publicacion
