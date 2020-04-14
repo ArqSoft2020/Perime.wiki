@@ -222,15 +222,14 @@ data_model_view ::
 			relational data_model ubicacion_microservice {  
   
 				elements {  
-					data_entity ubicacion_user {  
+					data_entity ubicacion {  
 						attributes {  
 							int id_user;   
 							string nomb_user;  
 							int dir_user;  
 							int id_publicacion;  
 							string nomb_publicacion;  
-							date fecha;  
-							date hora;  
+							date fecha;    
 						}  
 					}  
 				}  
@@ -337,6 +336,7 @@ data_model_view ::
 - **Producto:** 
 - **Multimedia:** 
 - **Usuario:** La entidad User es la encargada de mantener la información de los usuarios y la permite realizar el login del mismo. Para ello, esta consta de atributos como nombre de usuario, celular, dirección, correo electrónico y contraseña.
+- **Ubicacion:** El modelo ubicacion se encarga de llamar las direcciones del usuario, para luego desplegar esta informacion dentro de un mapa. Para ello consta de atributos como, id del usuario, nombre de usuario, direccion del usuario, nombre de la publicacion, id de la publicacion, direccion donde se recoge el producto y la fecha de la publicacion.
 
 
 ### 2.3. Vista de Componentes y Conectores (C&C)
