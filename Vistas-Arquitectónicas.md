@@ -331,7 +331,7 @@ data_model_view ::
 ```
 
 #### 2.2.3. Descripción de la Vista de datos
-- **Publicación:** 
+- **Publicación:** Es el Elemento ( _documento en MongoDB_ ) que almacenara las cualidades de un producto el cual el usuario desea vender ó intercambiar mediante nuestra plataforma, también se almacenan en este las indicaciones provistas para realizar la venta o intercambio del producto.
 - **Categoria:** 
 - **Producto:** 
 - **Multimedia:** 
