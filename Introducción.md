@@ -30,7 +30,7 @@ Périme tiene un objetivo social por el cual ha establecido funcionalidades muy 
 - Los usuarios deben registrarse para hacer uso de la aplicación.
 
 
-#### 1.1.4. Prototipo: #2
+#### 1.1.4. Prototipo: #3
 
 ### 1.2. Equipo
 
@@ -46,3 +46,4 @@ Périme tiene un objetivo social por el cual ha establecido funcionalidades muy 
 #### 1.2.3. Lista de Arquitectos Líderes:
 * Prototipo #1 - Miller Alexander Correa Gonzalez
 * Prototipo #2 - Kevin Alejandro Vanegas Morales
+* Prototipo #3 - Luis Alejandro Ávila Guevara
