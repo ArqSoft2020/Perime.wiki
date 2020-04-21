@@ -17,45 +17,36 @@ decomposition_view ::
 		
 	elements {  
 		module mapa;  
-		module buscador; 
 		module cuenta; 
 		module publicaciones; 
 		submodule mostrarMapa;  
 		submodule actualizarMapa;  
 		submodule crearCuenta;  
-		submodule crearFiltro;  
 		submodule leerCuenta; 
 		submodule actualizarCuenta;  
 		submodule crearPublicacion;  
 		submodule leerPublicacion;  
 		submodule actualizarPublicacion; 
 		submodule eliminarPublicacion; 
-		functionality eliminarTexto;  
-		functionality enviarTexto;  
-		functionality subirFoto;  
-		functionality listarConversaciones;  
-		functionality obtenerContenidoConversacion;  
-		functionality notificarMensaje;  
-		functionality borradoManualConversacion;  
-		functionality borradoAutomaticoConversacion;  
-		functionality mostrarMarcadores;  
+		submodule busqueda; 
+		submodule comentarios; 
+                functionality mostrarMarcadores;  
 		functionality mostrarMapaCalor;  
-		functionality reubicarResultadoBusqueda;  
-		functionality filtroUbicacion;  
-		functionality filtroTienda;  
-		functionality filtroTipoProducto;  
-		functionality registrarse;  
-		functionality listarConfiguraciones;  
+		functionality reubicarResultadoBusqueda;
+		functionality registrarse;    
 		functionality listarInformacion;  
 		functionality autenticacion;  
 		functionality modificarInformacion;  
-		functionality subirFotoCuenta;  
+		functionality subirFotoCuenta;
 		functionality anadirDescripcion;  
 		functionality anadirImagenPublicacion;  
 		functionality anadirCaducidad;  
 		functionality anadirUbicacion;  
-		functionality anadirCategorias;  
+		functionality anadirCategorias;
+		functionality anadirPrecio;  
 		functionality seleccionarProductoYaExistente;  
+		functionality listarPublicacion;  
+		functionality obtenerContenidoPublicacion;  
 		functionality listarPublicacion;  
 		functionality obtenerContenidoPublicacion;  
 		functionality editarDescripcion;  
@@ -64,27 +55,33 @@ decomposition_view ::
 		functionality editarFechaCaducidad; 
 		functionality borradoManualPublicacion;  
 		functionality borradoAutomaticoPublicacion;  
-
+		functionality filtroUbicacion;  
+		functionality filtroTienda;  
+		functionality filtroTipoProducto;  
+		functionality crearComentario;  
+		functionality eliminarComentario;  
+		functionality visualizarComentarios;  
+		functionality modificarComentario;  	  
 	}  
 		
 	relations {  
 		sm: mostrarMapa is_part_of m: mapa;  
-		sm: actualizarMapa is_part_of m: mapa;  
-		sm: crearFiltro is_part_of m: buscador;  
+		sm: actualizarMapa is_part_of m: mapa;   
 		sm: crearCuenta is_part_of m: cuenta;  
 		sm: leerCuenta is_part_of m: cuenta; 
 		sm: actualizarCuenta is_part_of m: cuenta; 
 		sm: crearPublicacion is_part_of m: publicaciones;  
 		sm: leerPublicacion is_part_of m: publicaciones; 
 		sm: actualizarPublicacion is_part_of m: publicaciones;  
-		sm: eliminarPublicacion is_part_of m: publicaciones; 				 
+		sm: eliminarPublicacion is_part_of m: publicaciones; 		
+
+sm: busqueda is_part_of m: publicaciones; 	
+sm: comentarios is_part_of m: publicaciones; 	
+		 
 	        f: mostrarMarcadores is_part_of sm: mostrarMapa;  
+f: mostrarMapaCalor is_part_of sm: mostrarMapa;  
 		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
-		f: filtroUbicacion is_part_of sm: crearFiltro;  
-		f: filtroTienda is_part_of sm: crearFiltro;  
-                f: filtroTipoProducto is_part_of sm: crearFiltro;  
 		f: registrarse is_part_of sm: crearCuenta;  
-		f: listarConfiguraciones is_part_of sm: leerCuenta;   
 		f: listarInformacion is_part_of sm: leerCuenta;  
 		f: autenticacion is_part_of sm: leerCuenta;  
 		f: modificarInformacion is_part_of sm: actualizarCuenta; 
@@ -94,6 +91,7 @@ decomposition_view ::
 		f: anadirCaducidad is_part_of sm: crearPublicacion; 
 		f: anadirUbicacion is_part_of sm: crearPublicacion; 
 		f: anadirCategorias is_part_of sm: crearPublicacion; 
+f: anadirPrecio is_part_of sm: crearPublicacion; 
 		f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion; 
 		f: listarPublicacion is_part_of sm: leerPublicacion; 
 		f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion; 
@@ -103,6 +101,20 @@ decomposition_view ::
 		f: editarFechaCaducidad is_part_of sm: actualizarPublicacion; 
 		f: borradoManualPublicacion is_part_of sm: eliminarPublicacion; 
 		f: borradoAutomaticoPublicacion is_part_of sm: eliminarPublicacion; 
+
+		f: filtroUbicacion is_part_of sm: busqueda; 
+		f: filtroTiendas is_part_of sm: busqueda; 
+		f: filtroTipoProducto is_part_of sm: busqueda; 
+		f: crearComentario is_part_of sm: comentarios; 
+		f: eliminarComentario is_part_of sm: comentarios; 
+		f: visualizarComentario is_part_of sm: comentarios; 
+		f: modificarComentario is_part_of sm: comentarios; 
+
+
+
+
+
+
 	}  
 	
 ```
