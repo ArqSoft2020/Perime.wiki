@@ -354,37 +354,27 @@ component_and_connector_view ::
 
 	elements { 
 		component_types { 
-			frontend; 
-			backend; 
+			microservice;
+                        storage;
 			database; 
-			external; 
+			apiGateway; 
 		} 
-		component frontend perime_gui_movil; 
-		component frontend perime_gui_web; 
-		component backend perime_cuenta; 
-		component backend perime_publicacion; 
-		component backend perime_busqueda; 
+		component microservice perime_user; 
+		component microservice perime_publication; 
+		component microservice perime_busqueda; 
+                component microservice perime_multimedia;
 		component database perime_publicacion_db; 
-		component external perime_map_sdk; 
-		component external perime_losprecios_sdk; 
+		component database perime_user_db;
+                component apiGateway grapghql;
+
 		connector rest_connector; 
 		connector database_connector; 
-		connector external_connector; 
 	} 
 
 	relations { 
-		attachment (rest_connector: perime_gui_movil, perime_cuenta); 
-		attachment (rest_connector: perime_gui_movil, perime_publicacion); 
-		attachment (rest_connector: perime_gui_movil, perime_busqueda); 
-		attachment (rest_connector: perime_gui_web, perime_cuenta); 
-		attachment (rest_connector: perime_gui_web, perime_publicacion); 
-		attachment (rest_connector: perime_gui_web, perime_busqueda); 
 		attachment (database_connector: perime_publicacion, perime_publicacion_db); 
-		attachment (database_connector: perime_busqueda, perime_publicacion_db); 
-		attachment (external_connector: perime_map_sdk, perime_gui_movil); 
-		attachment (external_connector: perime_map_sdk, perime_gui_web); 
-		attachment (external_connector: perime_map_sdk, perime_busqueda); 
-		attachment (external_connector: perime_losprecios_sdk, perime_busqueda); 
+		attachment (database_connector: perime_user, perime_user_db); 
+		 
 	} 
 
 ```
