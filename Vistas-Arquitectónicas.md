@@ -170,7 +170,7 @@ decomposition_view ::
 - **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
 - **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
 - **BÚSQUEDA:** .
-- **COMENTARIOS: Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
+- **COMENTARIOS:** Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
 
 ###### Funcionalidades
 
@@ -208,10 +208,10 @@ decomposition_view ::
 - **Filtro Tiendas:** Obtener publicaciones específicas asociadas directamente a una tienda.
 - **Filtro Tipo de Productos:** Obtener publicaciones coincidentes respecto a la categoría de la publicación que se busca.
 
-- **Crear Comentario: Agregar a la base de datos la relación del texto con la publicación donde se crea el comentario.
-- **Eliminar Comentario: Proceso de buscar el comentario y eliminarlo de la publicación en la que se encuentra.
-- **Visualizar Comentarios: Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
-- **Modificar Comentario: Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
+- **Crear Comentario:** Agregar a la base de datos la relación del texto con la publicación donde se crea el comentario.
+- **Eliminar Comentario:** Proceso de buscar el comentario y eliminarlo de la publicación en la que se encuentra.
+- **Visualizar Comentarios:** Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
+- **Modificar Comentario:** Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
 
 ### 2.2. Vista de Modelo de Datos
 
