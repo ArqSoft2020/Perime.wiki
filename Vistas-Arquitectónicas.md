@@ -226,7 +226,7 @@ decomposition_view ::
 data_model_view :: 
 
 
-	relational data_model perime_user_db { 
+	relational data_model perime_user { 
 		elements { 
 			data_entity user { 
 				attributes { 
@@ -246,7 +246,7 @@ data_model_view ::
 
 	 
 
-	relational data_model ubicacion_microservice {  
+	relational data_model perime_ubicacion {  
 		elements {  
 			data_entity ubicacion {  
 				attributes {  
@@ -264,7 +264,7 @@ data_model_view ::
 	}  
 
  
-	relational data_model busqueda_microservice { 
+	relational data_model perime_busqueda { 
 		elements { 
 			data_entity categoria { 
 				attributes { 
@@ -288,14 +288,14 @@ data_model_view ::
 		} 
 	} 
 			 
-	relational data_model multimedia_microservice { 
+	relational data_model perime_multimedia { 
 		elements { 
 			data_entity multimedia { 
 				attributes { 
 					int id; 
-					int multiable_id; 
-					string multiable_type; 
-					string multimedia_path; 
+					int id_model_media;
+					string type_model_media;
+					string path_media;
 					datetime timestamps; 
 				} 
 			} 
@@ -305,7 +305,7 @@ data_model_view ::
 	} 
 			 
 
-	nosql data_model publication {  
+	nosql data_model perime_publication {  
 		elements {  
 			data_entity publication {  
 				attributes {  
@@ -325,7 +325,7 @@ data_model_view ::
         } 
         
 	 
-	nosql data_model comments{  
+	nosql data_model perime_comments {  
 		elements {  	  
 			data_entity comments{  
 				attributes {  
