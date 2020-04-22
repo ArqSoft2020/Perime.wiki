@@ -19,45 +19,64 @@ decomposition_view ::
 		module mapa;  
 		module cuenta; 
 		module publicaciones; 
+
+                # MAPA
 		submodule mostrarMapa;  
-		submodule actualizarMapa;  
+		submodule actualizarMapa; 
+                
+                # CUENTA
 		submodule crearCuenta;  
 		submodule leerCuenta; 
 		submodule actualizarCuenta;  
+
+                # PUBLICACIONES
 		submodule crearPublicacion;  
 		submodule leerPublicacion;  
 		submodule actualizarPublicacion; 
 		submodule eliminarPublicacion; 
 		submodule busqueda; 
 		submodule comentarios; 
+
+                
+                # MAPA
                 functionality mostrarMarcadores;  
 		functionality mostrarMapaCalor;  
 		functionality reubicarResultadoBusqueda;
-		functionality registrarse;    
+
+                # CUENTA
+		functionality registrarse; 
+		functionality datosDeContacto;    
+		functionality listarConfiguraciones;  
 		functionality listarInformacion;  
 		functionality autenticacion;  
 		functionality modificarInformacion;  
 		functionality subirFotoCuenta;
+
+                # PUBLICACIONES
 		functionality anadirDescripcion;  
 		functionality anadirImagenPublicacion;  
 		functionality anadirCaducidad;  
 		functionality anadirUbicacion;  
 		functionality anadirCategorias;
-		functionality anadirPrecio;  
+		functionality anadirPrecio;
 		functionality seleccionarProductoYaExistente;  
+		functionality anadirDatoscontacto;
+
 		functionality listarPublicacion;  
-		functionality obtenerContenidoPublicacion;  
-		functionality listarPublicacion;  
-		functionality obtenerContenidoPublicacion;  
+		functionality obtenerContenidoPublicacion;
+  
 		functionality editarDescripcion;  
 		functionality cambiarImagen; 
 		functionality cambiarPrecio;  
 		functionality editarFechaCaducidad; 
+
 		functionality borradoManualPublicacion;  
 		functionality borradoAutomaticoPublicacion;  
+
 		functionality filtroUbicacion;  
 		functionality filtroTienda;  
 		functionality filtroTipoProducto;  
+
 		functionality crearComentario;  
 		functionality eliminarComentario;  
 		functionality visualizarComentarios;  
@@ -74,18 +93,24 @@ decomposition_view ::
 		sm: leerPublicacion is_part_of m: publicaciones; 
 		sm: actualizarPublicacion is_part_of m: publicaciones;  
 		sm: eliminarPublicacion is_part_of m: publicaciones; 		
-
                 sm: busqueda is_part_of m: publicaciones;
                 sm: comentarios is_part_of m: publicaciones;
+
 
 	        f: mostrarMarcadores is_part_of sm: mostrarMapa;  
                 f: mostrarMapaCalor is_part_of sm: mostrarMapa;  
 		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
-		f: registrarse is_part_of sm: crearCuenta;  
+
+
+		f: registrarse is_part_of sm: crearCuenta;
+		f: datosDeContacto is_part_of sm: crearCuenta; 
+		f: listarConfiguracion is_part_of sm: leerCuenta; 
 		f: listarInformacion is_part_of sm: leerCuenta;  
 		f: autenticacion is_part_of sm: leerCuenta;  
 		f: modificarInformacion is_part_of sm: actualizarCuenta; 
 		f: subirFotoCuenta is_part_of sm: actualizarCuenta; 
+
+
 		f: anadirDescripcion is_part_of sm: crearPublicacion; 
 		f: anadirImagenPublicacion is_part_of sm: crearPublicacion; 
 		f: anadirCaducidad is_part_of sm: crearPublicacion; 
@@ -93,6 +118,8 @@ decomposition_view ::
 		f: anadirCategorias is_part_of sm: crearPublicacion; 
                 f: anadirPrecio is_part_of sm: crearPublicacion; 
 		f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion; 
+                f: anadirDatosContacto is_part_of sm: crearPublicacion; 
+
 		f: listarPublicacion is_part_of sm: leerPublicacion; 
 		f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion; 
 		f: editarDescripcion is_part_of sm: actualizarPublicacion; 
@@ -109,11 +136,6 @@ decomposition_view ::
 		f: eliminarComentario is_part_of sm: comentarios; 
 		f: visualizarComentario is_part_of sm: comentarios; 
 		f: modificarComentario is_part_of sm: comentarios; 
-
-
-
-
-
 
 	}  
 	
