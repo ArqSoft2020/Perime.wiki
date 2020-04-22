@@ -3,11 +3,11 @@
 ### 2.1. Vista de Descomposición
 
 #### 2.1.1. Representación en Grafo
-![Vista grafo](https://trello.com/1/cards/5e76614998d5a0274153f158/attachments/5e953c9b77e96e673ef455ee/previews/download?backingUrl=https%3A%2F%2Ftrello-attachments.s3.amazonaws.com%2F5e72ba9a1407707c8c6498c5%2F5e76614998d5a0274153f158%2F88afa0e3beeabbdd290ce98e9df4411f%2FVistas-Vista_Grafo_.png)
+![Vista grafo](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614998d5a0274153f158/0014d98edb6af22599e9de2e5b5f572e/NUEVAS_VISTAS-Vista_Grafo_.png)
 
 #### 2.1.2. Representación en Cajas
 
-![Vista Caja](https://trello.com/1/cards/5e766149d9dde77c4c40f3b0/attachments/5e953d5280c8aa680c502f10/previews/download?backingUrl=https%3A%2F%2Ftrello-attachments.s3.amazonaws.com%2F5e72ba9a1407707c8c6498c5%2F5e766149d9dde77c4c40f3b0%2F710b27ea78aeaf849a451a0727cdc352%2FVistas-Vista_Cajas.png)
+![Vista Caja](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e766149d9dde77c4c40f3b0/b19bb16a5e2e1883714e0205bf025b80/NUEVAS_VISTAS-Vista_Cajas.png)
 
 #### 2.1.3. Representación en Sarch
 
@@ -344,7 +344,7 @@ data_model_view ::
 
 #### 2.3.1. Representación Gráfica
 
-![Vista de Componentes y Conectores (C&C)](https://trello-attachments.s3.amazonaws.com/5e840dde32e1a87fb7895d32/1051x735/c350cd89e69e8850ffbd261a3258698f/Vistas-View_C%26C.png)
+![Vista de Componentes y Conectores (C&C)](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614ad41ae3431ef388c9/db68e0437bc0af032671d64361fb5164/NUEVAS_VISTAS-View_C%26C.png)
 
 #### 2.3.2. Representación en Sarch
 
