@@ -97,11 +97,13 @@ decomposition_view ::
                 sm: comentarios is_part_of m: publicaciones;
 
 
+                # MAPA
 	        f: mostrarMarcadores is_part_of sm: mostrarMapa;  
                 f: mostrarMapaCalor is_part_of sm: mostrarMapa;  
 		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
 
 
+                # CUENTA
 		f: registrarse is_part_of sm: crearCuenta;
 		f: datosDeContacto is_part_of sm: crearCuenta; 
 		f: listarConfiguracion is_part_of sm: leerCuenta; 
@@ -111,6 +113,7 @@ decomposition_view ::
 		f: subirFotoCuenta is_part_of sm: actualizarCuenta; 
 
 
+                # PUBLICACIONES
 		f: anadirDescripcion is_part_of sm: crearPublicacion; 
 		f: anadirImagenPublicacion is_part_of sm: crearPublicacion; 
 		f: anadirCaducidad is_part_of sm: crearPublicacion; 
