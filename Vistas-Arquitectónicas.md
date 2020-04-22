@@ -224,133 +224,122 @@ decomposition_view ::
 ```
 
 data_model_view :: 
-			relational data_model perime_user_db { 
-				elements { 
-					data_entity user { 
-						attributes { 
-							int id; 
-							string username; 
-							string passhash; 
-							string address; 
-							string email; 
-							int cellphone; 
-								} 
-							} 
+
+
+	relational data_model perime_user_db { 
+		elements { 
+			data_entity user { 
+				attributes { 
+					int id; 
+					string username; 
+					string passhash; 
+					string address; 
+					string email; 
+					int cellphone; 
+				} 
+			} 
 							 
-						} 
+		} 
  
-						relations { 
-						} 
-			} 
-			 
-			relational data_model ubicacion_microservice {  
-  
-				elements {  
-					data_entity ubicacion {  
-						attributes {  
-							int id_user;   
-							string nomb_user;  
-							int dir_user;  
-							int id_publicacion;  
-							string nomb_publicacion;  
-							date fecha;    
-						}  
-					}  
+		relations { } 
+	} 
+
+	 
+
+	relational data_model ubicacion_microservice {  
+		elements {  
+			data_entity ubicacion {  
+				attributes {  
+					int id_user;   
+					string nomb_user;  
+					int dir_user;  
+					int id_publicacion;  
+					string nomb_publicacion;  
+					date fecha;    
 				}  
-  
-				relations {  
-				}  
-  
 			}  
-			 
-			relational data_model busqueda_microservice { 
+		}  
+
+		relations {  }  
+	}  
+
  
-				elements { 
-					data_entity categoria { 
-						attributes { 
-							int id; 
-							string nombrecategoria; 
-							string tipocategoria; 
-						} 
-					} 
-					data_entity producto { 
-						attributes { 
-							int id; 
-							int categoriaid; 
-							string nombreproducto; 
-							string descripcion;					 
-						} 
-					} 
+	relational data_model busqueda_microservice { 
+		elements { 
+			data_entity categoria { 
+				attributes { 
+					int id; 
+					string nombrecategoria; 
+					string tipocategoria; 
 				} 
- 
-				relations { 
-					one_to_many (categoria, producto);					 
-				} 
- 
 			} 
-			 
-			relational data_model multimedia_microservice { 
- 
-				elements { 
-					data_entity multimedia { 
-						attributes { 
-							int id; 
-							int multiable_id; 
-							string multiable_type; 
-							string multimedia_path; 
-							datetime timestamps; 
-						} 
-					} 
+			data_entity producto { 
+				attributes { 
+					int id; 
+					int categoriaid; 
+					string nombreproducto; 
+					string descripcion;
 				} 
- 
-				relations { 
-					 
-				} 
- 
 			} 
-			 
-			nosql data_model publication {  
-  
-	            elements {  
-	  
-	                data_entity publication {  
-	                    attributes {  
-	                        int id_publication;  
-	                        string title;  
-	                        string description;  
-	                        bool state_publication;  
-	                        string contact_information;  
-	                        int id_image;  
-	                        int stock;  
-	                        datetime expiration_date;                              
-	                        int price;  
-	                        string categories ;  
-	                    }  
-	                }                 
-  
-            	} 
-  
-        	} 
-        	 
-        	nosql data_model publication {  
-  
-		        elements {  
-		  
-		            data_entity comments{  
-		                attributes {  
-		                        int id_comments;  
-		                        int id_publication;  
-		                        string text_comment;  
-		                        datetime date_comment;  
-		                        int id_user;  
-		                }  
-		            }  
-		  
-		        }  
+		} 
  
-    		}  
+		relations { 
+			one_to_many (categoria, producto);
+		} 
+	} 
 			 
-		:: 
+	relational data_model multimedia_microservice { 
+		elements { 
+			data_entity multimedia { 
+				attributes { 
+					int id; 
+					int multiable_id; 
+					string multiable_type; 
+					string multimedia_path; 
+					datetime timestamps; 
+				} 
+			} 
+		} 
+
+		relations { } 
+	} 
+			 
+
+	nosql data_model publication {  
+		elements {  
+			data_entity publication {  
+				attributes {  
+					int id_publication;  
+					string title;  
+					string description;  
+					bool state_publication;  
+					string contact_information;  
+					int id_image;  
+					int stock;  
+					datetime expiration_date;                              
+					int price;  
+					string categories ;  
+				}  
+			}                 
+		} 
+        } 
+        
+	 
+	nosql data_model comments{  
+		elements {  	  
+			data_entity comments{  
+				attributes {  
+					int id_comments;  
+					int id_publication;  
+					string text_comment;  
+					datetime date_comment;  
+					int id_user;  
+				}  
+			}  
+		}  
+	}  
+			 
+	:: 
 
 ```
 
