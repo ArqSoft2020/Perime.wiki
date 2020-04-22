@@ -75,11 +75,11 @@ decomposition_view ::
 		sm: actualizarPublicacion is_part_of m: publicaciones;  
 		sm: eliminarPublicacion is_part_of m: publicaciones; 		
 
-sm: busqueda is_part_of m: publicaciones; 	
-sm: comentarios is_part_of m: publicaciones; 	
-		 
+                sm: busqueda is_part_of m: publicaciones;
+                sm: comentarios is_part_of m: publicaciones;
+
 	        f: mostrarMarcadores is_part_of sm: mostrarMapa;  
-f: mostrarMapaCalor is_part_of sm: mostrarMapa;  
+                f: mostrarMapaCalor is_part_of sm: mostrarMapa;  
 		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
 		f: registrarse is_part_of sm: crearCuenta;  
 		f: listarInformacion is_part_of sm: leerCuenta;  
@@ -91,7 +91,7 @@ f: mostrarMapaCalor is_part_of sm: mostrarMapa;
 		f: anadirCaducidad is_part_of sm: crearPublicacion; 
 		f: anadirUbicacion is_part_of sm: crearPublicacion; 
 		f: anadirCategorias is_part_of sm: crearPublicacion; 
-f: anadirPrecio is_part_of sm: crearPublicacion; 
+                f: anadirPrecio is_part_of sm: crearPublicacion; 
 		f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion; 
 		f: listarPublicacion is_part_of sm: leerPublicacion; 
 		f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion; 
