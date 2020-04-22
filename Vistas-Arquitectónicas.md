@@ -191,7 +191,7 @@ f: anadirPrecio is_part_of sm: crearPublicacion;
 ### 2.2. Vista de Modelo de Datos
 
 #### 2.2.1. Representación Gráfica.
-![MODELO DE DATOS - BUSQUEDA - MULTIMEDIA - COMENTARIOS - PUBLICACIONES - USUARIO](https://trello-attachments.s3.amazonaws.com/5e840c348a6f0a67597f80a2/5ea09e1a0322833951b61e7a/e685670a818545aa9be5ee04d541a785/VISTAS_MODELO_DE_DATOS_ACTUALIZADAS-Todos.png)
+![MODELO DE DATOS - BUSQUEDA - MULTIMEDIA - COMENTARIOS - PUBLICACIONES - USUARIO - PRODUCTOS](https://trello-attachments.s3.amazonaws.com/5e840c348a6f0a67597f80a2/5ea09e1a0322833951b61e7a/e685670a818545aa9be5ee04d541a785/VISTAS_MODELO_DE_DATOS_ACTUALIZADAS-Todos.png)
 
 
 #### 2.2.2. Representación en Sarch.
