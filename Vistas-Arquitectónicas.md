@@ -3,143 +3,144 @@
 ### 2.1. Vista de Descomposición
 
 #### 2.1.1. Representación en Grafo
-![Vista grafo](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614998d5a0274153f158/999ef2c0a704587e73d9f4fd5a20cd2b/NUEVAS_VISTAS-Vista_Grafo.png)
+![Vista grafo](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614998d5a0274153f158/0014d98edb6af22599e9de2e5b5f572e/NUEVAS_VISTAS-Vista_Grafo_.png)
 
 #### 2.1.2. Representación en Cajas
 
-![Vista Caja](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e766149d9dde77c4c40f3b0/ed3832c1c8f7f5a52d1641fc92d861dd/NUEVAS_VISTAS-Vista_Cajas.png)
+![Vista Caja](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e766149d9dde77c4c40f3b0/b19bb16a5e2e1883714e0205bf025b80/NUEVAS_VISTAS-Vista_Cajas.png)
 
 #### 2.1.3. Representación en Sarch
 
 ```
 
 decomposition_view ::  
-		
-	elements {  
-		module mapa;  
-		module cuenta; 
-		module publicaciones; 
+        
+    elements {  
+        module mapa;  
+        module cuenta;
+        module publicacion;
 
                 # MAPA
-		submodule mostrarMapa;  
-		submodule actualizarMapa; 
+        submodule mostrarMapa;  
+        submodule actualizarMapa;
                 
                 # CUENTA
-		submodule crearCuenta;  
-		submodule leerCuenta; 
-		submodule actualizarCuenta;  
+        submodule crearCuenta;  
+        submodule leerCuenta;
+        submodule actualizarCuenta;  
 
                 # PUBLICACIONES
-		submodule crearPublicacion;  
-		submodule leerPublicacion;  
-		submodule actualizarPublicacion; 
-		submodule eliminarPublicacion; 
-		submodule busqueda; 
-		submodule comentarios; 
+        submodule crearPublicacion;  
+        submodule leerPublicacion;  
+        submodule actualizarPublicacion;
+        submodule eliminarPublicacion;
+        submodule busqueda;
+        submodule comentario;
 
                 
                 # MAPA
                 functionality mostrarMarcadores;  
-		functionality mostrarMapaCalor;  
-		functionality reubicarResultadoBusqueda;
+        functionality mostrarMapaCalor;  
+        functionality reubicarResultadoBusqueda;
 
                 # CUENTA
-		functionality registrarse; 
-		functionality datosDeContacto;     
-		functionality listarInformacion;  
-		functionality autenticacion;  
-		functionality modificarInformacion;  
-		functionality subirFotoCuenta;
+        functionality registrarse;
+        functionality datosDeContacto;    
+        functionality listarInformacion;  
+        functionality autenticacion;  
+        functionality modificarInformacion;  
+        functionality subirFotoCuenta;
 
                 # PUBLICACIONES
-		functionality anadirDescripcion;  
-		functionality anadirImagenPublicacion;  
-		functionality anadirCaducidad;  
-		functionality anadirUbicacion;  
-		functionality anadirCategorias;
-		functionality anadirPrecio;
-		functionality seleccionarProductoYaExistente;  
-		functionality anadirDatoscontacto;
+        functionality anadirDescripcion;  
+        functionality anadirImagenPublicacion;  
+        functionality anadirCaducidad;  
+        functionality anadirUbicacion;  
+        functionality anadirCategorias;
+        functionality anadirPrecio;
+        functionality seleccionarProductoYaExistente;  
+        functionality anadirDatoscontacto;
 
-		functionality listarPublicacion;  
-		functionality obtenerContenidoPublicacion;
-  
-		functionality editarDescripcion;  
-		functionality cambiarImagen; 
-		functionality cambiarPrecio;  
-		functionality editarFechaCaducidad; 
+        functionality listarPublicacion;  
+        functionality obtenerContenidoPublicacion;
+ 
+        functionality editarDescripcion;  
+        functionality cambiarImagen;
+        functionality cambiarPrecio;  
+        functionality editarFechaCaducidad;
 
-		functionality borradoManualPublicacion;  
-		functionality borradoAutomaticoPublicacion;  
+        functionality borradoManualPublicacion;  
+        functionality borradoAutomaticoPublicacion;  
 
-		functionality filtroUbicacion;  
-		functionality filtroTienda;  
-		functionality filtroTipoProducto;  
+        functionality filtroUbicacion;  
+        functionality filtroTiendas;  
+        functionality filtroTipoProducto;  
 
-		functionality crearComentario;  
-		functionality eliminarComentario;  
-		functionality visualizarComentarios;  
-		functionality modificarComentario;  	  
-	}  
-		
-	relations {  
-		sm: mostrarMapa is_part_of m: mapa;  
-		sm: actualizarMapa is_part_of m: mapa;   
-		sm: crearCuenta is_part_of m: cuenta;  
-		sm: leerCuenta is_part_of m: cuenta; 
-		sm: actualizarCuenta is_part_of m: cuenta; 
-		sm: crearPublicacion is_part_of m: publicaciones;  
-		sm: leerPublicacion is_part_of m: publicaciones; 
-		sm: actualizarPublicacion is_part_of m: publicaciones;  
-		sm: eliminarPublicacion is_part_of m: publicaciones; 		
+        functionality crearComentario;  
+        functionality eliminarComentario;  
+        functionality visualizarComentarios;  
+        functionality modificarComentario;        
+    }  
+        
+    relations {  
+        sm: mostrarMapa is_part_of m: mapa;  
+        sm: actualizarMapa is_part_of m: mapa;   
+        sm: crearCuenta is_part_of m: cuenta;  
+        sm: leerCuenta is_part_of m: cuenta;
+        sm: actualizarCuenta is_part_of m: cuenta;
+        sm: crearPublicacion is_part_of m: publicaciones;  
+        sm: leerPublicacion is_part_of m: publicaciones;
+        sm: actualizarPublicacion is_part_of m: publicaciones;  
+        sm: eliminarPublicacion is_part_of m: publicaciones;         
                 sm: busqueda is_part_of m: publicaciones;
                 sm: comentarios is_part_of m: publicaciones;
 
 
                 # MAPA
-	        f: mostrarMarcadores is_part_of sm: mostrarMapa;  
+            f: mostrarMarcadores is_part_of sm: mostrarMapa;  
                 f: mostrarMapaCalor is_part_of sm: mostrarMapa;  
-		f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
+        f: reubicarResultadoBusqueda is_part_of sm: actualizarMapa;  
 
 
                 # CUENTA
-		f: registrarse is_part_of sm: crearCuenta;
-		f: datosDeContacto is_part_of sm: crearCuenta; 
-		f: listarInformacion is_part_of sm: leerCuenta;  
-		f: autenticacion is_part_of sm: leerCuenta;  
-		f: modificarInformacion is_part_of sm: actualizarCuenta; 
-		f: subirFotoCuenta is_part_of sm: actualizarCuenta; 
+        f: registrarse is_part_of sm: crearCuenta;
+        f: datosDeContacto is_part_of sm: crearCuenta;
+        f: listarConfiguracion is_part_of sm: leerCuenta;
+        f: listarInformacion is_part_of sm: leerCuenta;  
+        f: autenticacion is_part_of sm: leerCuenta;  
+        f: modificarInformacion is_part_of sm: actualizarCuenta;
+        f: subirFotoCuenta is_part_of sm: actualizarCuenta;
 
 
                 # PUBLICACIONES
-		f: anadirDescripcion is_part_of sm: crearPublicacion; 
-		f: anadirImagenPublicacion is_part_of sm: crearPublicacion; 
-		f: anadirCaducidad is_part_of sm: crearPublicacion; 
-		f: anadirUbicacion is_part_of sm: crearPublicacion; 
-		f: anadirCategorias is_part_of sm: crearPublicacion; 
-                f: anadirPrecio is_part_of sm: crearPublicacion; 
-		f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion; 
-                f: anadirDatosContacto is_part_of sm: crearPublicacion; 
+        f: anadirDescripcion is_part_of sm: crearPublicacion;
+        f: anadirImagenPublicacion is_part_of sm: crearPublicacion;
+        f: anadirCaducidad is_part_of sm: crearPublicacion;
+        f: anadirUbicacion is_part_of sm: crearPublicacion;
+        f: anadirCategorias is_part_of sm: crearPublicacion;
+                f: anadirPrecio is_part_of sm: crearPublicacion;
+        f: seleccionarProductoYaExistente is_part_of sm: crearPublicacion;
+                f: anadirDatosContacto is_part_of sm: crearPublicacion;
 
-		f: listarPublicacion is_part_of sm: leerPublicacion; 
-		f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion; 
-		f: editarDescripcion is_part_of sm: actualizarPublicacion; 
-		f: cambiarImagen is_part_of sm: actualizarPublicacion; 
-		f: cambiarPrecio is_part_of sm: actualizarPublicacion; 
-		f: editarFechaCaducidad is_part_of sm: actualizarPublicacion; 
-		f: borradoManualPublicacion is_part_of sm: eliminarPublicacion; 
-		f: borradoAutomaticoPublicacion is_part_of sm: eliminarPublicacion; 
+        f: listarPublicacion is_part_of sm: leerPublicacion;
+        f: obtenerContenidoPublicacion is_part_of sm: leerPublicacion;
+        f: editarDescripcion is_part_of sm: actualizarPublicacion;
+        f: cambiarImagen is_part_of sm: actualizarPublicacion;
+        f: cambiarPrecio is_part_of sm: actualizarPublicacion;
+        f: editarFechaCaducidad is_part_of sm: actualizarPublicacion;
+        f: borradoManualPublicacion is_part_of sm: eliminarPublicacion;
+        f: borradoAutomaticoPublicacion is_part_of sm: eliminarPublicacion;
 
-		f: filtroUbicacion is_part_of sm: busqueda; 
-		f: filtroTiendas is_part_of sm: busqueda; 
-		f: filtroTipoProducto is_part_of sm: busqueda; 
-		f: crearComentario is_part_of sm: comentarios; 
-		f: eliminarComentario is_part_of sm: comentarios; 
-		f: visualizarComentario is_part_of sm: comentarios; 
-		f: modificarComentario is_part_of sm: comentarios; 
+        f: filtroUbicacion is_part_of sm: busqueda;
+        f: filtroTiendas is_part_of sm: busqueda;
+        f: filtroTipoProducto is_part_of sm: busqueda;
+        f: crearComentario is_part_of sm: comentarios;
+        f: eliminarComentario is_part_of sm: comentarios;
+        f: visualizarComentario is_part_of sm: comentarios;
+        f: modificarComentario is_part_of sm: comentarios;
 
-	}  
-	
+    }  
+    
 ```
 
 
@@ -147,84 +148,88 @@ decomposition_view ::
 #### 2.1.4. Descripción de la Vista:
 ##### 1. Elementos
 
-###### Módulos
-
 - **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
    
-
-  - **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
+  - **Mostrar Mapa:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
 
     - **Mostrar Marcadores:** Ubicar figuras en el Mapa que representan la ubicación de un producto asociado a una publicación.
     - **Mostrar Mapa de Calor:** Colorear en el mapa zonas de alta proliferación de marcadores con un color de una tonalidad mas alta y en zonas de baja proliferación con un color de una tonalidad baja.
 
+  - **Actualizar Mapa:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación de el área geográfica que es visualizada el usuario.
 
-  - **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación de el área geográfica que es visualizada el usuario.
-
-    - **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o puntos de calor en tiempo Real.
+    - **Reubicar Resultado Búsqueda:** Actualizar Marcadores o puntos de calor en tiempo Real.
 
 
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
 
-  - **CREAR CUENTA:** Prepara un perfil de usuario para un cliente dentro del sistema.
+  - **Crear Cuenta:** Prepara un perfil de usuario para un cliente dentro del sistema.
 
     - **Registrarse:** Proceso de obtención de información, verificación y construcción de un perfil de usuario.
     - **Datos de Contacto:** Proceso de obtención de información del usuario que servirá para ser contactado.
 
 
-  - **LEER CUENTA:** Realiza una petición para obtener toda la información de un perfil de usuario específico.
+  - **Leer Cuenta:** Realiza una petición para obtener toda la información de un perfil de usuario específico.
 
     - **Listar Información:** Mostrar todos los datos básicos de un perfil de usuario al publico.
-    - **Autenticación** Realizar una petición para obtener un token de autenticación el cual le permita acceder a su información mediante la validación de un correo electronico y una contraseña.
+    - **Autenticación** Realizar una petición para obtener un token de autenticación el cual le permita acceder a su información mediante la validación de un correo electrónico y una contraseña.
 
 
-  - **ACTUALIZAR CUENTA:** Realiza una petición para modificar una variable de una cuenta de usuario específica.
+  - **Actualizar cuenta:** Realiza una petición para modificar una variable de una cuenta de usuario específica.
 
-    - **Modificar Información usuario:** Realizar una petición para modificar un campo específico del perfil de usuario de un cliente.
+    - **Modificar Información:** Realizar una petición para modificar un campo específico del perfil de usuario de un cliente.
     - **Subir Foto Cuenta:** Realizar el cambio de la Imagen de su perfil de usuario realizando la carga de dicha imagen mediante un formulario.
 
 
-- **PUBLICACIONES:** Servicio de plataforma pública de productos.
+- **PUBLICACIÓN:** Servicio de plataforma pública de productos.
 
-  - **CREAR PUBLICACIÓN:** Prepara un esquema para la creación de un producto dentro del sistema.
+  - **Crear Publicación:** Prepara un esquema para la creación de un producto dentro del sistema.
 
-    - **Añadir Descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
+    - **Añadir descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
     - **Añadir Imagen Publicación:** Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
     - **Añadir Caducidad:** Introducir una fecha límite de consumo de un producto que se va a publicar mediante un campo de fecha.
     - **Añadir Ubicación:** Introducir unas coordenadas de un producto que se va a publicar mediante el mapa.
     - **Añadir Categorías:** Introducir una etiqueta para un producto que se va a publicar mediante un selector.
     - **Añadir Precio:** Permite añadir el precio de un producto para la publicación.
     - **Seleccionar producto ya existente:** Campo donde se pueden seleccionar productos previos en el que ya está la descripción y detalle del producto a subir, con esto se puede evitar tener que buscar la especificación del producto que publique.
-    - **Añadir datos de contacto:** ---------FALTA ---------.
+    - **Añadir datos de contacto:** Permite agregar los datos de contacto en la publicación; por default se colocan los almacenado en el usuario.
 
-  - **LEER PUBLICACIÓN:** Realiza una petición para obtener toda la información de un producto específico.
+  - **Leer Publicación:** Realiza una petición para obtener toda la información de un producto específico.
 
     - **Listar Publicación:** Consultar las publicaciones creadas por el usuario, donde se muestra ubicación, imagen y descripción
     - **Obtener Contenido Publicación:** Realizar una petición que obtenga toda la información de una publicación específica.
 
-  - **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
+  - **Actualizar Publicación:** Se realiza una petición para modificar un campo de información de un producto específico.
 
     - **Editar Descripción:** Actualizar Campo Descripción de una publicación para cambiar la información de la publicidad, ya antes subida.
-    - **Cambiar Imágen:** Actualizar el archivo de imagen que representa el producto publicado.
+    - **Cambiar Imagen:** Actualizar el archivo de imagen que representa el producto publicado.
     - **Cambiar Precio:** Actualizar el valor numérico de costo del producto publicado
-    - **Editar Fecha Caducidad:** Actualizar campo para la fecha de vencimiento del producto.
+    - **Editar fecha de Caducidad:** Actualizar campo para la fecha de vencimiento del producto.
 
-  - **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
+  - **Eliminar Publicación:** Acción de Borrar los datos completos de un producto dentro del sistema.
 
-    - **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
-    - **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra.
+    - **Borrado Manual Publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
+    - **Borrado Automático publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra.
 
-  - **BÚSQUEDA:** Prepara los parametros para realizar consultas sobre las publicaciones.
+  - **Búsqueda:** Prepara los parámetros para realizar consultas sobre las publicaciones.
 
     - **Filtro Ubicación:** Obtener publicaciones específicas mediante la variable ubicación a través de un formulario.
     - **Filtro Tiendas:** Obtener publicaciones específicas asociadas directamente a una tienda.
     - **Filtro Tipo Producto:** Obtener publicaciones coincidentes respecto a la categoría de la publicación que se busca.
 
-  - **COMENTARIOS:** Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
+  - **Comentario:** Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
 
     - **Crear Comentario:** Agregar a la base de datos la relación del texto con la publicación donde se crea el comentario.
     - **Eliminar Comentario:** Proceso de buscar el comentario y eliminarlo de la publicación en la que se encuentra.
     - **Visualizar Comentarios:** Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
     - **Modificar Comentario:** Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
+
+###### Tecnologías
+- **Usuario:** 
+- **Publicación:** Utiliza la base de datos NoSQL
+- **Multimedia:** 
+- **Comentarios:** 
+- **Búsqueda:** Utiliza la base de datos MariaDB, el componente lógico está escrito en go, utiliza la librería 'mux' para el tratamiento nativo en go de los métodos html de forma más eficaz
+
 
 ### 2.2. Vista de Modelo de Datos
 
@@ -236,135 +241,135 @@ decomposition_view ::
 
 ```
 
-data_model_view :: 
+data_model_view ::
 
 
-	relational data_model perime_user { 
-		elements { 
-			data_entity user { 
-				attributes { 
-					int id; 
-					string name_user; 
-					string passhash_user; 
-					string address_user; 
-					string email_user; 
-					int cellphone_user; 
-				} 
-			} 
-							 
-		} 
+    relational data_model perime_user {
+        elements {
+            data_entity user {
+                attributes {
+                    int id;
+                    string name_user;
+                    string passhash_user;
+                    string address_user;
+                    string email_user;
+                    int cellphone_user;
+                }
+            }
+                            
+        }
  
-		relations { } 
-	} 
+        relations { }
+    }
 
-	 
+    
 
-	relational data_model perime_ubication {  
-		elements {  
-			data_entity ubication {  
-				attributes {  
-					int id;   
-					string name_user;  
-					string address_user;
-					int id_publication; 
-					string contact_publication; 
-					string name_publication;  
-					datetime expiration_date;    
-				}  
-			}  
-		}  
+relational data_model perime_ubication {  
+        elements {  
+            data_entity ubication {  
+                attributes {  
+                    int id;   
+                    string name_user;  
+                    string address_user;
+                    int id_publication;
+                    string contact_publication;
+                    string name_publication;  
+                    datetime expiration_date;    
+                }  
+            }  
+        }  
 
-		relations {  }  
-	}  
+        relations {  }  
+    }  
 
  
-	relational data_model perime_busqueda { 
-		elements { 
-			data_entity category { 
-				attributes { 
-					int id_category; 
-					string name_category; 
-					string type_category; 
-				} 
-			} 
-			data_entity product { 
-				attributes { 
-					int id_product; 
-					int id_cateogry; 
-					string name_product; 
-					string description_product;
-				} 
-			} 
-		} 
+    relational data_model perime_busqueda {
+        elements {
+            data_entity category {
+                attributes {
+                    int id_category;
+                    string name_category;
+                    string type_category;
+                }
+            }
+            data_entity product {
+                attributes {
+                    int id_product;
+                    int id_cateogry;
+                    string name_product;
+                    string description_product;
+                }
+            }
+        }
  
-		relations { 
-			one_to_many (category, product);
-		} 
-	} 
+        relations {
+            one_to_many (category, product);
+        }
+    }
 
 
-	relational data_model perime_multimedia { 
-		elements { 
-			data_entity multimedia { 
-				attributes { 
-					int id; 
-					int id_model_media;
-					string type_model_media;
-					string path_media;
-					datetime timestamps; 
-				} 
-			} 
-		} 
+    relational data_model perime_multimedia {
+        elements {
+            data_entity multimedia {
+                attributes {
+                    int id;
+                    int id_model_media;
+                    string type_model_media;
+                    string path_media;
+                    datetime timestamps;
+                }
+            }
+        }
 
-		relations { } 
-	} 
-			 
+        relations { }
+    }
+            
 
-	nosql data_model perime_publication {  
-		elements {  
-			data_entity publication {  
-				attributes {  
-					int id_publication;  
-					string title;  
-					string description;  
-					bool state_publication;  
-					string contact_information;  
-					int id_image;  
-					int stock;  
-					datetime expiration_date;                              
-					int price;  
-					string categories ;  
-				}  
-			}                 
-		} 
-        } 
+    nosql data_model perime_publication {  
+        elements {  
+            data_entity publication {  
+                attributes {  
+                    int id_publication;  
+                    string title;  
+                    string description;  
+                    bool state_publication;  
+                    string contact_information;  
+                    int id_image;  
+                    int stock;  
+                    datetime expiration_date;                              
+                    int price;  
+                    string categories ;  
+                }  
+            }                 
+        }
+        }
         
-	 
-	nosql data_model perime_comment {  
-		elements {  	  
-			data_entity comments{  
-				attributes {  
-					int id;  
-					int id_publication;  
-					string text_comment;  
-					datetime date_comment;  
-					int id_user;  
-				}  
-			}  
-		}  
-	}  
-			 
-	:: 
+    
+    nosql data_model perime_comment {  
+        elements {        
+            data_entity comments{  
+                attributes {  
+                    int id;  
+                    int id_publication;  
+                    string text_comment;  
+                    datetime date_comment;  
+                    int id_user;  
+                }  
+            }  
+        }  
+    }  
+            
+    ::
 
 ```
 
 #### 2.2.3. Descripción de la Vista de datos
 - **Publicación:** Es el Elemento ( _documento en MongoDB_ ) que almacenara las cualidades de un producto el cual el usuario desea vender ó intercambiar mediante nuestra plataforma, también se almacenan en este las indicaciones provistas para realizar la venta o intercambio del producto.
-- **Producto:** La entidad productos esta encargada de representar el producto, tiene asociado un nombre de producto como tambien una descripción 
+- **Producto:** La entidad productos esta encargada de representar el producto, tiene asociado un nombre de producto como tambien una descripción
 - **Categoria:** La entidad Categoria esta asociada a uno o mas productos. Cada categoria tiene un nombre y tipo. Esta entidad permite realizar filtrados de los productos.
 - **Multimedia:** La entidad Multimedia permite el almacenamiento de imagenes, esta es consumida por Publicación y por Usuario.
 - **Usuario:** La entidad User es la encargada de mantener la información de los usuarios y la permite realizar el login del mismo. Para ello, esta consta de atributos como nombre de usuario, celular, dirección, correo electrónico y contraseña.
-- **Ubicacion:** El modelo ubicacion se encarga de llamar las direcciones del usuario, para luego desplegar esta informacion dentro de un mapa. Para ello consta de atributos como, id del usuario, nombre de usuario, direccion del usuario, nombre de la publicacion, id de la publicacion, direccion donde se recoge el producto y la fecha de la publicacion.
+- **Ubicacion:** El modelo ubicacion se encarga de llamar las direcciones del usuario, para luego desplegar esta informacion dentro de un mapa. Para ello consta de atributos como, id del usuario, nombre de usuario, direccion del usuario, nombre de la publicacion, id de la publicacion, direccion donde se recoge el producto y la fecha de vencimiento del producto.
 
 
 ### 2.3. Vista de Componentes y Conectores (C&C)
@@ -376,41 +381,43 @@ data_model_view ::
 #### 2.3.2. Representación en Sarch
 
 ```
-	
-component_and_connector_view :: 
+    
+component_and_connector_view ::
 
-	elements { 
-		component_types { 
-			microservice;
+    elements {
+        component_types {
+            microservice;
                         storage;
-			database; 
-			apiGateway; 
-		} 
-		component microservice perime_user_ms; 
-		component microservice perime_publication_ms; 
-		component microservice perime_search_ms; 
-                component microservice perime_media_ms;
-                component microservice perime_comment_ms;
-		component database perime_publicacion_db; 
-		component database perime_user_db;
-		component database perime_search_db;
-		component database perime_media_db;
-                component database perime_comment_db
-                component apiGateway grapghql;
+            database;
+            apiGateway;
+        }
+        component microservice perime_user_ms;
+        component microservice perime_publication_ms;
+        component microservice perime_search_ms;
+             component microservice perime_media_ms;
+             component microservice perime_comment_ms;
+     component microservice perime_ubication_ms;
+        component database perime_publication_db;
+        component database perime_user_db;
+        component database perime_search_db;
+        component database perime_media_db;
+             component database perime_comment_db;
+     component database perime_ubication_db;
+             component apiGateway grapghql;
 
-		connector rest_connector; 
-		connector database_connector; 
-	} 
+        connector rest_connector;
+        connector database_connector;
+    }
 
-	relations { 
-		attachment (database_connector: perime_publication_ms, perime_publitacion_db); 
-		attachment (database_connector: perime_user_ms, perime_user_db); 
-		attachment (database_connector: perime_search_ms, perime_search_db); 
-		attachment (database_connector: perime_comment_ms, perime_comment_db);
-		attachment (database_connector: perime_ubication_ms, perime_ubication_db);  
-		attachment (database_connector: perime_media_ms, perime_media_db);  
-		 
-	} 
+    relations {
+        attachment (database_connector: perime_publication_ms, perime_publitacion_db);
+        attachment (database_connector: perime_user_ms, perime_user_db);
+        attachment (database_connector: perime_search_ms, perime_search_db);
+        attachment (database_connector: perime_comment_ms, perime_comment_db);
+        attachment (database_connector: perime_ubication_ms, perime_ubication_db);  
+        attachment (database_connector: perime_media_ms, perime_media_db);  
+        
+    }
 
 ```
 
@@ -421,7 +428,7 @@ Existen cuatro tipos de de componentes. A continuación, la descripción de cada
 - **Frontend:** Interfaces por las que el usuario podrá realizar uso de la aplicación.
 - **Backend:** Lógica sobre la cual trabaja el sistema.
 - **Database:** Base de datos (relacional o no) donde se almacenarán los datos de la aplicación.
-- **External:** Se refiere a componentes de terceros que se utilizarán en el sistema. 
+- **External:** Se refiere a componentes de terceros que se utilizarán en el sistema.
 
 
 
@@ -431,12 +438,11 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 
 - **Component frontend perime_gui_movil:** funciona para el uso del sistema desde un dispositivo como celular o tablet.
 - **Component frontend perime_gui_web:** funciona para el uso del sistema desde un navegador.
-- **Component backend perime_cuenta:** realiza las actividades requeridas para administrar la información del usuario.
-- **Component backend perime_publicacion:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
-- **Component backend perime_busqueda:** realiza las consultas necesarias en los datos existentes en la base de datos y en el componente externo losprecios, para alimentar la información que renderiza en la GUI.
-- **Component database perime_publicacion_db:** base de datos encargada de almacenar los datos de las ofertas y servir a búsquedas de los productos.
+- **Component backend perime_user:** realiza las actividades requeridas para administrar la información del usuario.
+- **Component backend perime_publication:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
+- **Component backend perime_search:** realiza las consultas necesarias en los datos existentes en la base de datos .
+- **Component database perime_publication_db:** base de datos encargada de almacenar los datos de las ofertas y servir a búsquedas de los productos.
 - **Component external perime_map_sdk:** componente del cual se consumirá con el fin de proporcionar una vista con mapa en las interfaces.
-- **Component external perime_losprecios_sdk:** componente del cual se obtendrá información de los productos.
 - **Connector rest_connector:** conexión rest hacia los componentes de frontend desde los componentes del backend.
 - **Connector database_connector:** conexión a las bases de datos desde los componentes en el backend.
 - **Connector external_connector:** conexión a los componentes externos para su uso.
