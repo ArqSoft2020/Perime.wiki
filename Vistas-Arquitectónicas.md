@@ -471,6 +471,7 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 Finalmente, se presentan las relaciones de la vista C&C
 
 **attachment** (database_connector: perime_publication_ms, perime_publication_db): Se encarga de conectar el componente lógico con la base de datos, puerto: 3000
+
 **attachment** (database_connector: perime_user_ms, perime_user_db): Se encarga de conectar el componente lógico con la base de datos, puerto: 5432
 **attachment** (database_connector: perime_search_ms, perime_search_db): Se encarga de conectar el componente lógico con la base de datos, puerto: 60001
 **attachment** (database_connector: perime_media_ms, perime_multimedia_db):  Se encarga de conectar el componente lógico con la base de datos, puerto:  3306
