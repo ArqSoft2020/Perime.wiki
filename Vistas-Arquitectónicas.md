@@ -223,14 +223,6 @@ decomposition_view ::
     - **Visualizar Comentarios:** Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
     - **Modificar Comentario:** Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
 
-###### Tecnologías
-- **Usuario:** 
-- **Publicación:** Utiliza la base de datos NoSQL
-- **Multimedia:** 
-- **Comentarios:** 
-- **Búsqueda:** Utiliza la base de datos MariaDB, el componente lógico está escrito en go, utiliza la librería 'mux' para el tratamiento nativo en go de los métodos html de forma más eficaz
-
-
 ### 2.2. Vista de Modelo de Datos
 
 #### 2.2.1. Representación Gráfica.
@@ -420,10 +412,14 @@ component_and_connector_view ::
         attachment (database_connector: perime_media_ms, perime_media_db);  
 
         attachment (rest_connector: perime_user_ms, perime_api);
-        attachment (rest_connector: perime_user_ms, perime_api);
-        attachment (rest_connector: perime_user_ms, perime_api);
-        attachment (rest_connector: perime_user_ms, perime_api);
- 
+        attachment (rest_connector: perime_search_ms, perime_api);
+        attachment (rest_connector: perime_comment_ms, perime_api);
+        attachment (rest_connector: perime_pubication_ms, perime_api);
+        attachment (rest_connector: perime_ubication_ms, perime_api);
+        attachment (rest_connector: perime_media_ms, perime_api); 
+
+        attachment (graphql_connector: perime_api, graphqlClient); 
+
         
     }
 
