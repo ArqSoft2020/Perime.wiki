@@ -154,7 +154,6 @@ decomposition_view ::
 - **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
 - **PUBLICACIONES:** Servicio de plataforma pública de productos.
-- **ARCHIVOS:** Servicio de gestión de archivos del sistema.
 
 ###### Submódulos
 
