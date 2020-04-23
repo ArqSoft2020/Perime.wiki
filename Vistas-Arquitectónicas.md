@@ -218,7 +218,7 @@ decomposition_view ::
 - **Publicación:** 
 - **Multimedia:** 
 - **Comentarios:** 
-- **Busqueda:** Utiliza la base de datos MariaDB, el componente logico esta escrito en go, utiliza la libreria de mux para el tratamiento nativo de los metodos html
+- **Busqueda:** Utiliza la base de datos MariaDB, el componente logico esta escrito en go, utiliza la libreria 'mux' para el tratamiento nativo en go de los metodos html de forma mas eficaz
 
 ### 2.2. Vista de Modelo de Datos
 
