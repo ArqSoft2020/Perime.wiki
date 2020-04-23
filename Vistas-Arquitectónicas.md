@@ -261,16 +261,17 @@ data_model_view ::
 
 	 
 
-	relational data_model perime_ubicacion {  
+	relational data_model perime_ubication {  
 		elements {  
-			data_entity ubicacion {  
+			data_entity ubication {  
 				attributes {  
-					int id_user;   
-					string nomb_user;  
-					int dir_user;  
-					int id_publicacion;  
-					string nomb_publicacion;  
-					date fecha;    
+					int id;   
+					string name_user;  
+					string address_user;
+					int id_publication; 
+					string contact_publication; 
+					string name_publication;  
+					datetime expiration_date;    
 				}  
 			}  
 		}  
