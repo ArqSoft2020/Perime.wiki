@@ -318,15 +318,15 @@ data_model_view ::
 			data_entity publication {  
 				attributes {  
 					int id_publication;  
-					string title;  
-					string description;  
+					string title_publication;  
+					string description_publication;  
 					bool state_publication;  
-					string contact_information;  
+					string contact_information_publication;  
 					int id_image;  
-					int stock;  
-					datetime expiration_date;                              
-					int price;  
-					string categories ;  
+					int stock_publication;  
+					datetime expiration_date_publication;                              
+					int price_publication;  
+					int id_categories ;  
 				}  
 			}                 
 		} 
@@ -337,7 +337,7 @@ data_model_view ::
 		elements {  	  
 			data_entity comments{  
 				attributes {  
-					int id;  
+					int id_comment;  
 					int id_publication;  
 					string text_comment;  
 					datetime date_comment;  
