@@ -330,7 +330,7 @@ data_model_view ::
 		elements {  	  
 			data_entity comments{  
 				attributes {  
-					int id_comments;  
+					int id;  
 					int id_publication;  
 					string text_comment;  
 					datetime date_comment;  
