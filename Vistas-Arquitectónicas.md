@@ -3,7 +3,7 @@
 ### 2.1. Vista de Descomposición
 
 #### 2.1.1. Representación en Grafo
-![Vista grafo](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614998d5a0274153f158/1889d7f9c6bb5c35a66f69cb59b301d1/NUEVAS_VISTAS-Vista_Grafo_.png)
+![Vista grafo](https://trello-attachments.s3.amazonaws.com/5e72ba9a1407707c8c6498c5/5e76614998d5a0274153f158/0014d98edb6af22599e9de2e5b5f572e/NUEVAS_VISTAS-Vista_Grafo_.png)
 
 #### 2.1.2. Representación en Cajas
 
@@ -152,77 +152,86 @@ decomposition_view ::
 ###### Módulos
 
 - **MAPA:** Servicio de geolocalización en el planeta a través de una interfaz que simula la tierra.
+   
+
+  - **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
+
+    - **Mostrar Marcadores:** Ubicar figuras en el Mapa que representan la ubicación de un producto asociado a una publicación.
+    - **Mostrar Mapa de Calor:** Colorear en el mapa zonas de alta proliferación de marcadores con un color de una tonalidad mas alta y en zonas de baja proliferación con un color de una tonalidad baja.
+
+
+  - **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación de el área geográfica que es visualizada el usuario.
+
+    - **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o puntos de calor en tiempo Real.
+
+
 - **CUENTA:** Servicio de perfiles de usuario únicos para cada nuevo cliente.
+
+  - **CREAR CUENTA:** Prepara un perfil de usuario para un cliente dentro del sistema.
+
+    - **Registrarse:** Proceso de obtención de información, verificación y construcción de un perfil de usuario.
+    - **Datos de Contacto:** Proceso de obtención de información del usuario que servirá para ser contactado.
+
+
+  - **LEER CUENTA:** Realiza una petición para obtener toda la información de un perfil de usuario específico.
+
+    - **Listar Información:** Mostrar todos los datos básicos de un perfil de usuario al publico.
+    - **Autenticación** Realizar una petición para obtener un token de autenticación el cual le permita acceder a su información mediante la validación de un correo electronico y una contraseña.
+
+
+  - **ACTUALIZAR CUENTA:** Realiza una petición para modificar una variable de una cuenta de usuario específica.
+
+    - **Modificar Información usuario:** Realizar una petición para modificar un campo específico del perfil de usuario de un cliente.
+    - **Subir Foto Cuenta:** Realizar el cambio de la Imagen de su perfil de usuario realizando la carga de dicha imagen mediante un formulario.
+
+
 - **PUBLICACIONES:** Servicio de plataforma pública de productos.
 
-###### Submódulos
+  - **CREAR PUBLICACIÓN:** Prepara un esquema para la creación de un producto dentro del sistema.
 
-- **MOSTRAR MAPA:** Se realiza una representación gráfica simplificada de un área geográfica sobre el cual se sitúan marcadores para representar la ubicación de los productos.
-- **ACTUALIZAR MAPA:** Se realiza la reubicación de todos los marcadores, el coloreado de las zonas con alta incidencia de marcadores en la representación de el área geográfica que es visualizada el usuario.
+    - **Añadir Descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
+    - **Añadir Imagen Publicación:** Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
+    - **Añadir Caducidad:** Introducir una fecha límite de consumo de un producto que se va a publicar mediante un campo de fecha.
+    - **Añadir Ubicación:** Introducir unas coordenadas de un producto que se va a publicar mediante el mapa.
+    - **Añadir Categorías:** Introducir una etiqueta para un producto que se va a publicar mediante un selector.
+    - **Añadir Precio:** Permite añadir el precio de un producto para la publicación.
+    - **Seleccionar producto ya existente:** Campo donde se pueden seleccionar productos previos en el que ya está la descripción y detalle del producto a subir, con esto se puede evitar tener que buscar la especificación del producto que publique.
+    - **Añadir datos de contacto:** ---------FALTA ---------.
 
-- **CREAR CUENTA:** Prepara un perfil de usuario para un cliente dentro del sistema.
-- **LEER CUENTA:** Realiza una petición para obtener toda la información de un perfil de usuario específico.
-- **ACTUALIZAR CUENTA:** Realiza una petición para modificar una variable de una cuenta de usuario específica.
+  - **LEER PUBLICACIÓN:** Realiza una petición para obtener toda la información de un producto específico.
 
-- **CREAR PUBLICACIÓN:** Prepara un esquema para la creación de un producto dentro del sistema.
-- **LEER PUBLICACIÓN:** Realiza una petición para obtener toda la información de un producto específico.
-- **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
-- **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
-- **BÚSQUEDA:** Prepara los parametros para realizar consultas sobre las publicaciones.
-- **COMENTARIOS:** Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
+    - **Listar Publicación:** Consultar las publicaciones creadas por el usuario, donde se muestra ubicación, imagen y descripción
+    - **Obtener Contenido Publicación:** Realizar una petición que obtenga toda la información de una publicación específica.
 
-###### Funcionalidades
+  - **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
 
-- **Mostrar Marcadores:** Ubicar figuras en el Mapa que representan la ubicación de un producto asociado a una publicación.
-- **Mostrar Mapa de Calor:** Colorear en el mapa zonas de alta proliferación de marcadores con un color de una tonalidad mas alta y en zonas de baja proliferación con un color de una tonalidad baja.
-- **Reubicar Resultado de Búsqueda:** Actualizar Marcadores o puntos de calor en tiempo Real.
+    - **Editar Descripción:** Actualizar Campo Descripción de una publicación para cambiar la información de la publicidad, ya antes subida.
+    - **Cambiar Imágen:** Actualizar el archivo de imagen que representa el producto publicado.
+    - **Cambiar Precio:** Actualizar el valor numérico de costo del producto publicado
+    - **Editar Fecha Caducidad:** Actualizar campo para la fecha de vencimiento del producto.
 
+  - **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
 
-- **Registrarse:** Proceso de obtención de información, verificación y construcción de un perfil de usuario.
-- **Listar Información:** Mostrar todos los datos básicos de un perfil de usuario al publico.
-- **Autenticarse:** Realizar una petición para obtener un token de autenticación el cual le permita acceder a su información mediante la validación de un correo electronico y una contraseña.
-- **Modificar Información usuario:** Realizar una petición para modificar un campo específico del perfil de usuario de un cliente.
-- **Subir Foto Cuenta:** Realizar el cambio de la Imagen de su perfil de usuario realizando la carga de dicha imagen mediante un formulario.
+    - **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
+    - **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra.
 
-- **Añadir Descripción:** Introducir una descripción detallada de un producto que se va a publicar mediante un campo de texto espacioso.
-- **Añadir Imagen Publicación:** Introducir una Imagen de un producto que se va a publicar mediante un campo de archivos.
-- **Añadir Caducidad:** Introducir una fecha límite de consumo de un producto que se va a publicar mediante un campo de fecha.
-- **Añadir Ubicación:** Introducir unas coordenadas de un producto que se va a publicar mediante el mapa.
-- **Añadir Categorías:** Introducir una etiqueta para un producto que se va a publicar mediante un selector.
-- **Añadir Precio:** Permite añadir el precio de un producto para la publicación.
-- **Seleccionar Producto Ya existente:** Campo donde se pueden seleccionar productos previos en el que ya está la descripción y detalle del producto a subir, con esto se puede evitar tener que buscar la especificación del producto que publique.
+  - **BÚSQUEDA:** Prepara los parametros para realizar consultas sobre las publicaciones.
 
-- **Listar Publicación:** Consultar las publicaciones creadas por el usuario, donde se muestra ubicación, imagen y descripción
-- **Obtener Contenido Publicación:** Realizar una petición que obtenga toda la información de una publicación específica.
+    - **Filtro Ubicación:** Obtener publicaciones específicas mediante la variable ubicación a través de un formulario.
+    - **Filtro Tiendas:** Obtener publicaciones específicas asociadas directamente a una tienda.
+    - **Filtro Tipo Producto:** Obtener publicaciones coincidentes respecto a la categoría de la publicación que se busca.
 
-- **Editar Descripción:** Actualizar Campo Descripción de una publicación para cambiar la información de la publicidad, ya antes subida.
-- **Cambiar Imagen:** Actualizar el archivo de imagen que representa el producto publicado.
-- **Cambiar Precio:** Actualizar el valor numérico de costo del producto publicado
-- **Editar Fecha Caducidad:** Actualizar campo para la fecha de vencimiento del producto.
+  - **COMENTARIOS:** Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
 
-- **Borrado Manual de publicación:** Eliminado completo de una publicación sobre un producto a través de un botón desde la interfaz gráfica.
-- **Borrado Automático de publicación:** Eliminado completo de una publicación sobre un producto de inmediato disparado por haberse concretado una compra (si está habilitado en la configuración)
-
-- **Filtro Ubicacion:** Obtener publicaciones específicas mediante la variable ubicación a través de un formulario.
-- **Filtro Tiendas:** Obtener publicaciones específicas asociadas directamente a una tienda.
-- **Filtro Tipo de Productos:** Obtener publicaciones coincidentes respecto a la categoría de la publicación que se busca.
-
-- **Crear Comentario:** Agregar a la base de datos la relación del texto con la publicación donde se crea el comentario.
-- **Eliminar Comentario:** Proceso de buscar el comentario y eliminarlo de la publicación en la que se encuentra.
-- **Visualizar Comentarios:** Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
-- **Modificar Comentario:** Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
-
-###### Tecnologias
-- **Usuario:** 
-- **Publicación:** 
-- **Multimedia:** 
-- **Comentarios:** 
-- **Busqueda:** Utiliza la base de datos MariaDB, el componente logico esta escrito en go, utiliza la libreria 'mux' para el tratamiento nativo en go de los metodos html de forma mas eficaz
+    - **Crear Comentario:** Agregar a la base de datos la relación del texto con la publicación donde se crea el comentario.
+    - **Eliminar Comentario:** Proceso de buscar el comentario y eliminarlo de la publicación en la que se encuentra.
+    - **Visualizar Comentarios:** Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
+    - **Modificar Comentario:** Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
 
 ### 2.2. Vista de Modelo de Datos
 
 #### 2.2.1. Representación Gráfica.
-![MODELO DE DATOS - BUSQUEDA - MULTIMEDIA - COMENTARIOS - PUBLICACIONES - USUARIO - PRODUCTOS](https://trello-attachments.s3.amazonaws.com/5e840c348a6f0a67597f80a2/5ea09e1a0322833951b61e7a/99d4c23df4b75d0b2943924979082aab/VISTAS_MODELO_DE_DATOS_ACTUALIZADAS-Todos.jpg)
+![MODELO DE DATOS - BUSQUEDA - MULTIMEDIA - COMENTARIOS - PUBLICACIONES - USUARIO - PRODUCTOS](https://trello-attachments.s3.amazonaws.com/5e840c348a6f0a67597f80a2/5ea09e1a0322833951b61e7a/e685670a818545aa9be5ee04d541a785/VISTAS_MODELO_DE_DATOS_ACTUALIZADAS-Todos.png)
 
 
 #### 2.2.2. Representación en Sarch.
@@ -317,15 +326,15 @@ data_model_view ::
 			data_entity publication {  
 				attributes {  
 					int id_publication;  
-					string title_publication;  
-					string description_publication;  
+					string title;  
+					string description;  
 					bool state_publication;  
-					string contact_information_publication;  
+					string contact_information;  
 					int id_image;  
-					int stock_publication;  
-					datetime expiration_date_publication;                              
-					int price_publication;  
-					int id_categories ;  
+					int stock;  
+					datetime expiration_date;                              
+					int price;  
+					string categories ;  
 				}  
 			}                 
 		} 
@@ -336,7 +345,7 @@ data_model_view ::
 		elements {  	  
 			data_entity comments{  
 				attributes {  
-					int id_comment;  
+					int id;  
 					int id_publication;  
 					string text_comment;  
 					datetime date_comment;  
