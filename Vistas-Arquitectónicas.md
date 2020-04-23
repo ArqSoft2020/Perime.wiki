@@ -45,8 +45,7 @@ decomposition_view ::
 
                 # CUENTA
 		functionality registrarse; 
-		functionality datosDeContacto;    
-		functionality listarConfiguraciones;  
+		functionality datosDeContacto;     
 		functionality listarInformacion;  
 		functionality autenticacion;  
 		functionality modificarInformacion;  
@@ -106,7 +105,6 @@ decomposition_view ::
                 # CUENTA
 		f: registrarse is_part_of sm: crearCuenta;
 		f: datosDeContacto is_part_of sm: crearCuenta; 
-		f: listarConfiguracion is_part_of sm: leerCuenta; 
 		f: listarInformacion is_part_of sm: leerCuenta;  
 		f: autenticacion is_part_of sm: leerCuenta;  
 		f: modificarInformacion is_part_of sm: actualizarCuenta; 
