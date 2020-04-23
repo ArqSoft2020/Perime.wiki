@@ -169,7 +169,7 @@ decomposition_view ::
 - **LEER PUBLICACIÓN:** Realiza una petición para obtener toda la información de un producto específico.
 - **ACTUALIZAR PUBLICACIÓN:** Se realiza una petición para modificar un campo de información de un producto específico.
 - **ELIMINAR PUBLICACIÓN:** Acción de Borrar los datos completos de un producto dentro del sistema.
-- **BÚSQUEDA:** .
+- **BÚSQUEDA:** Prepara los parametros para realizar consultas sobre las publicaciones.
 - **COMENTARIOS:** Texto escrito por el usuario cliente sobre la publicación de algún producto de interés.
 
 ###### Funcionalidades
@@ -190,7 +190,7 @@ decomposition_view ::
 - **Añadir Caducidad:** Introducir una fecha límite de consumo de un producto que se va a publicar mediante un campo de fecha.
 - **Añadir Ubicación:** Introducir unas coordenadas de un producto que se va a publicar mediante el mapa.
 - **Añadir Categorías:** Introducir una etiqueta para un producto que se va a publicar mediante un selector.
-- **Añadir Precio:** .
+- **Añadir Precio:** Permite añadir el precio de un producto para la publicación.
 - **Seleccionar Producto Ya existente:** Campo donde se pueden seleccionar productos previos en el que ya está la descripción y detalle del producto a subir, con esto se puede evitar tener que buscar la especificación del producto que publique.
 
 - **Listar Publicación:** Consultar las publicaciones creadas por el usuario, donde se muestra ubicación, imagen y descripción
@@ -284,7 +284,7 @@ data_model_view ::
 		} 
  
 		relations { 
-			one_to_many (categoria, producto);
+			one_to_many (category, product);
 		} 
 	} 
 
@@ -374,11 +374,13 @@ component_and_connector_view ::
 		} 
 		component microservice perime_user_ms; 
 		component microservice perime_publication_ms; 
-		component microservice perime_busqueda_ms; 
-                component microservice perime_multimedia_ms;
+		component microservice perime_search_ms; 
+                component microservice perime_media_ms;
                 component microservice perime_comment_ms;
 		component database perime_publicacion_db; 
 		component database perime_user_db;
+		component database perime_search_db;
+		component database perime_media_db;
                 component database perime_comment_db
                 component apiGateway grapghql;
 
@@ -387,8 +389,12 @@ component_and_connector_view ::
 	} 
 
 	relations { 
-		attachment (database_connector: perime_publicacion, perime_publicacion_db); 
-		attachment (database_connector: perime_user, perime_user_db); 
+		attachment (database_connector: perime_publication_ms, perime_publitacion_db); 
+		attachment (database_connector: perime_user_ms, perime_user_db); 
+		attachment (database_connector: perime_search_ms, perime_search_db); 
+		attachment (database_connector: perime_comment_ms, perime_comment_db);
+		attachment (database_connector: perime_ubication_ms, perime_ubication_db);  
+		attachment (database_connector: perime_media_ms, perime_media_db);  
 		 
 	} 
 
