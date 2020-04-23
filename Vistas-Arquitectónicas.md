@@ -231,11 +231,11 @@ data_model_view ::
 			data_entity user { 
 				attributes { 
 					int id; 
-					string username; 
-					string passhash; 
-					string address; 
-					string email; 
-					int cellphone; 
+					string name_user; 
+					string passhash_user; 
+					string address_user; 
+					string email_user; 
+					int cellphone_user; 
 				} 
 			} 
 							 
@@ -266,19 +266,19 @@ data_model_view ::
  
 	relational data_model perime_busqueda { 
 		elements { 
-			data_entity categoria { 
+			data_entity category { 
 				attributes { 
-					int id; 
-					string nombrecategoria; 
-					string tipocategoria; 
+					int id_category; 
+					string name_category; 
+					string type_category; 
 				} 
 			} 
-			data_entity producto { 
+			data_entity product { 
 				attributes { 
-					int id; 
-					int categoriaid; 
-					string nombreproducto; 
-					string descripcion;
+					int id_product; 
+					int id_cateogry; 
+					string name_product; 
+					string description_product;
 				} 
 			} 
 		} 
