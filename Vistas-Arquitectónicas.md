@@ -326,7 +326,7 @@ data_model_view ::
         } 
         
 	 
-	nosql data_model perime_comments {  
+	nosql data_model perime_comment {  
 		elements {  	  
 			data_entity comments{  
 				attributes {  
