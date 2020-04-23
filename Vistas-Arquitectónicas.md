@@ -213,6 +213,13 @@ decomposition_view ::
 - **Visualizar Comentarios:** Mostrar todos los comentarios que tengan relacionada la publicación que se está visualizando .
 - **Modificar Comentario:** Realizar cambios en el texto del comentario de la publicación en la que se encuentra .
 
+###### Tecnologias
+- **Usuario:** 
+- **Publicación:** 
+- **Multimedia:** 
+- **Comentarios:** 
+- **Busqueda:** Utiliza la base de datos MariaDB, el componente logico esta escrito en go, utiliza la libreria de mux para el tratamiento nativo de los metodos html
+
 ### 2.2. Vista de Modelo de Datos
 
 #### 2.2.1. Representación Gráfica.
