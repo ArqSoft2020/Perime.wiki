@@ -372,12 +372,14 @@ component_and_connector_view ::
 			database; 
 			apiGateway; 
 		} 
-		component microservice perime_user; 
-		component microservice perime_publication; 
-		component microservice perime_busqueda; 
-                component microservice perime_multimedia;
+		component microservice perime_user_ms; 
+		component microservice perime_publication_ms; 
+		component microservice perime_busqueda_ms; 
+                component microservice perime_multimedia_ms;
+                component microservice perime_comment_ms;
 		component database perime_publicacion_db; 
 		component database perime_user_db;
+                component database perime_comment_db
                 component apiGateway grapghql;
 
 		connector rest_connector; 
