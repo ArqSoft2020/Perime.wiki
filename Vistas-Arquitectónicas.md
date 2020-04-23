@@ -429,10 +429,10 @@ component_and_connector_view ::
 
 Existen cuatro tipos de de componentes. A continuación, la descripción de cada uno de ellos.
 
-- **Frontend:** Interfaces por las que el usuario podrá realizar uso de la aplicación.
-- **Backend:** Lógica sobre la cual trabaja el sistema.
-- **Database:** Base de datos (relacional o no) donde se almacenarán los datos de la aplicación.
-- **External:** Se refiere a componentes de terceros que se utilizarán en el sistema.
+- **GraphQLClient:** Interfaz específica para el uso de un API Gateway realizado con GraphQL y por el cual el usuario podrá realizar uso de los servicios ofrecidos en la aplicación.
+- **Microservice:** Estructura lógica que contiene parte de las  funcionalidades del sistema.
+- **Database:** Estructura que almacena los  diferentes tipos de datos relacionados con la aplicación.
+- **API Gateway:** Permite la unificación de los servicios ofrecidos por los microservicios en un sólo componente el cual servirá como frontera para las peticiones desde el cliente.
 
 
 
@@ -440,7 +440,7 @@ Se presentan cada uno de los componentes y sus conectores junto con una pequeña
 
 
 
-- **Component frontend perime_gui_movil:** funciona para el uso del sistema desde un dispositivo como celular o tablet.
+- **Component graphqlCliente graphql_client:** funciona para el uso de las funcionalidades del sistema desde una 
 - **Component frontend perime_gui_web:** funciona para el uso del sistema desde un navegador.
 - **Component backend perime_user:** realiza las actividades requeridas para administrar la información del usuario.
 - **Component backend perime_publication:** realiza las actividades requeridas para la presentación del oferente con su respectivo producto.
