@@ -244,16 +244,16 @@ decomposition_view ::
 data_model_view ::
 
 
-    relational data_model perime_user {
+    relational data_model data_model_user {
         elements {
             data_entity user {
                 attributes {
                     int id;
-                    string name_user;
+                    string username_user;
                     string passhash_user;
                     string address_user;
                     string email_user;
-                    int cellphone_user;
+                    string cellphone_user;
                 }
             }
                             
@@ -264,7 +264,7 @@ data_model_view ::
 
     
 
-relational data_model perime_ubication {  
+relational data_model data_model_ubication {  
         elements {  
             data_entity ubication {  
                 attributes {  
@@ -283,7 +283,7 @@ relational data_model perime_ubication {
     }  
 
  
-    relational data_model perime_busqueda {
+    relational data_model data_model_busqueda {
         elements {
             data_entity category {
                 attributes {
@@ -308,7 +308,7 @@ relational data_model perime_ubication {
     }
 
 
-    relational data_model perime_multimedia {
+    relational data_model data_model_multimedia {
         elements {
             data_entity multimedia {
                 attributes {
@@ -325,7 +325,7 @@ relational data_model perime_ubication {
     }
             
 
-    nosql data_model perime_publication {  
+    nosql data_model data_model_publication {  
         elements {  
             data_entity publication {  
                 attributes {  
@@ -345,7 +345,7 @@ relational data_model perime_ubication {
         }
         
     
-    nosql data_model perime_comment {  
+    nosql data_model data_model_comment {  
         elements {        
             data_entity comments{  
                 attributes {  
@@ -364,12 +364,12 @@ relational data_model perime_ubication {
 ```
 
 #### 2.2.3. Descripción de la Vista de datos
-- **Publicación:** Es el Elemento ( _documento en MongoDB_ ) que almacenara las cualidades de un producto el cual el usuario desea vender ó intercambiar mediante nuestra plataforma, también se almacenan en este las indicaciones provistas para realizar la venta o intercambio del producto.
-- **Producto:** La entidad productos esta encargada de representar el producto, tiene asociado un nombre de producto como tambien una descripción
-- **Categoria:** La entidad Categoria esta asociada a uno o mas productos. Cada categoria tiene un nombre y tipo. Esta entidad permite realizar filtrados de los productos.
-- **Multimedia:** La entidad Multimedia permite el almacenamiento de imagenes, esta es consumida por Publicación y por Usuario.
-- **Usuario:** La entidad User es la encargada de mantener la información de los usuarios y la permite realizar el login del mismo. Para ello, esta consta de atributos como nombre de usuario, celular, dirección, correo electrónico y contraseña.
-- **Ubicacion:** El modelo ubicacion se encarga de llamar las direcciones del usuario, para luego desplegar esta informacion dentro de un mapa. Para ello consta de atributos como, id del usuario, nombre de usuario, direccion del usuario, nombre de la publicacion, id de la publicacion, direccion donde se recoge el producto y la fecha de vencimiento del producto.
+- **data_model_publication:** Es el Elemento ( _documento en MongoDB_ ) que almacenara las cualidades de un producto el cual el usuario desea vender ó intercambiar mediante nuestra plataforma, también se almacenan en este las indicaciones provistas para realizar la venta o intercambio del producto.
+- **data_model_product:** La entidad productos esta encargada de representar el producto, tiene asociado un nombre de producto como tambien una descripción
+- **data_model_category:** La entidad Categoria esta asociada a uno o mas productos. Cada categoria tiene un nombre y tipo. Esta entidad permite realizar filtrados de los productos.
+- **data_model_media:** La entidad Multimedia permite el almacenamiento de imagenes, esta es consumida por Publicación y por Usuario.
+- **data_model_user:** Este modelo se encarga de mantener la información de los usuarios y permite realizar el login del mismo. Para ello, esta consta de atributos como nombre de usuario, celular, dirección, correo electrónico y contraseña.
+- **data_model_ubication:** El modelo ubicacion se encarga de llamar las direcciones del usuario, para luego desplegar esta informacion dentro de un mapa. Para ello consta de atributos como, id del usuario, nombre de usuario, direccion del usuario, nombre de la publicacion, id de la publicacion, direccion donde se recoge el producto y la fecha de vencimiento del producto.
 
 
 ### 2.3. Vista de Componentes y Conectores (C&C)
@@ -387,35 +387,43 @@ component_and_connector_view ::
     elements {
         component_types {
             microservice;
-                        storage;
             database;
             apiGateway;
+            graphqlClient;
         }
         component microservice perime_user_ms;
         component microservice perime_publication_ms;
         component microservice perime_search_ms;
-             component microservice perime_media_ms;
-             component microservice perime_comment_ms;
-     component microservice perime_ubication_ms;
+        component microservice perime_media_ms;
+        component microservice perime_comment_ms;
+        component microservice perime_ubication_ms;
         component database perime_publication_db;
         component database perime_user_db;
         component database perime_search_db;
         component database perime_media_db;
-             component database perime_comment_db;
-     component database perime_ubication_db;
-             component apiGateway grapghql;
+        component database perime_comment_db;
+        component database perime_ubication_db;
+        component apiGateway grapghql;
+        component graphqlClient;
 
         connector rest_connector;
         connector database_connector;
+        connector graphql_connector;
     }
 
     relations {
-        attachment (database_connector: perime_publication_ms, perime_publitacion_db);
+        attachment (database_connector: perime_publication_ms, perime_publication_db);
         attachment (database_connector: perime_user_ms, perime_user_db);
         attachment (database_connector: perime_search_ms, perime_search_db);
         attachment (database_connector: perime_comment_ms, perime_comment_db);
         attachment (database_connector: perime_ubication_ms, perime_ubication_db);  
         attachment (database_connector: perime_media_ms, perime_media_db);  
+
+        attachment (rest_connector: perime_user_ms, perime_api);
+        attachment (rest_connector: perime_user_ms, perime_api);
+        attachment (rest_connector: perime_user_ms, perime_api);
+        attachment (rest_connector: perime_user_ms, perime_api);
+ 
         
     }
 
